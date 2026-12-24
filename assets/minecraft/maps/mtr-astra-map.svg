@@ -1,0 +1,427 @@
+<svg class="metro-map" xmlns="http://www.w3.org/2000/svg" width="2000" height="2250" viewBox="-4800 -5200 9600 10800" role="application" aria-labelledby="map-title map-description">
+  <title id="map-title">MTR Astra — Metro Network Map</title>
+  <desc id="map-description">Schematic map of the Blue, Red, Light Green, Green, and Yellow MRT lines, including the abandoned Whispering Sands station.</desc>
+  <defs>
+    <pattern id="astra-grid" width="480" height="480" patternUnits="userSpaceOnUse">
+      <path d="M240 0 480 240 240 480 0 240Z M0 0 480 480 M480 0 0 480" fill="none" stroke="#a7b5c8" stroke-opacity=".055" stroke-width="8"/>
+      <circle cx="240" cy="240" r="18" fill="none" stroke="#a7b5c8" stroke-opacity=".06" stroke-width="7"/>
+    </pattern>
+    <style>
+      .metro-map{background:#0b1018;font-family:Inter,"Segoe UI",Arial,sans-serif;cursor:grab;touch-action:none}
+      .metro-map.is-panning{cursor:grabbing}
+      text{fill:#f4f1e8}
+      .map-kicker{fill:#8c9aab;font-size:80px;font-weight:700;letter-spacing:18px}
+      .map-heading{font-size:190px;font-weight:800;letter-spacing:7px}
+      .map-note{fill:#8896a8;font-size:66px;letter-spacing:8px}
+      .route{fill:none;stroke-width:52;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s}
+      .blue{stroke:#3b82f6}.red{stroke:#ef4444}.light-green{stroke:#4ade80}.green{stroke:#16a34a}.yellow{stroke:#eab308}
+      .station-marker{cursor:pointer;outline:none}
+      .station-dot{fill:#0b1018;stroke:#f4f1e8;stroke-width:18}
+      .interchange-halo{fill:#0b1018;stroke:#fffdf6;stroke-width:24}
+      .interchange-inner{fill:#0b1018;stroke:#fffdf6;stroke-width:14}
+      .triple-pill{fill:#0b1018;stroke:#fffdf6;stroke-width:24}
+      .triple-core{fill:#fffdf6}
+      .abandoned-ring{fill:none;stroke:#dbe4ed;stroke-width:18;stroke-dasharray:32 24}
+      .terminal-badge{fill:#f4f1e8;stroke:#0b1018;stroke-width:12}
+      .terminal-number{fill:#101722;font-size:60px;font-weight:900;text-anchor:middle;dominant-baseline:central}
+      .station-label{font-size:142px;font-weight:740;paint-order:stroke;stroke:#0b1018;stroke-width:30px;stroke-linejoin:round}
+      .abandoned-label{fill:#aeb8c5;font-size:94px;font-style:italic;font-weight:500;paint-order:stroke;stroke:#0b1018;stroke-width:30px;stroke-linejoin:round}
+      .label-minor{opacity:0;pointer-events:none;transition:opacity .2s ease}
+      .metro-map.show-minor-labels .label-minor{opacity:1;pointer-events:auto}
+      .station-marker:hover .station-dot,.station-marker:focus .station-dot{transform:scale(1.35);transform-box:fill-box;transform-origin:center}
+      .station-marker:hover .abandoned-ring,.station-marker:focus .abandoned-ring{transform:scale(1.12);transform-box:fill-box;transform-origin:center}
+      .station-marker:hover .interchange-halo,.station-marker:focus .interchange-halo{stroke-width:32}
+      .station-marker:focus-visible .station-dot,.station-marker:focus-visible .interchange-halo{stroke:#eab308}
+      .station-label{pointer-events:none}
+      .compass{fill:#f4f1e8;font-size:74px;font-weight:800;letter-spacing:8px;text-anchor:middle}
+      .compass-line{stroke:#eab308;stroke-width:18}
+      .legend-panel{fill:#111a25;stroke:#293646;stroke-width:8}
+      .legend-title{fill:#d7cdb5;font-size:88px;font-weight:800;letter-spacing:14px}
+      .legend-name{font-size:126px;font-weight:740}
+      .legend-detail{fill:#94a1b0;font-size:90px}
+      .legend-badge{fill:#f4f1e8}
+      .legend-badge-text{fill:#101722;font-size:56px;font-weight:900;text-anchor:middle;dominant-baseline:central}
+      .line-key{cursor:pointer;outline:none}
+      .line-key:focus .key-outline,.line-key:hover .key-outline{stroke:#fff;stroke-width:12}
+      .key-outline{fill:transparent;stroke:transparent;stroke-width:12}
+      .metro-map[data-active-line="blue"] .route:not(.blue),.metro-map[data-active-line="red"] .route:not(.red),.metro-map[data-active-line="light-green"] .route:not(.light-green),.metro-map[data-active-line="green"] .route:not(.green),.metro-map[data-active-line="yellow"] .route:not(.yellow){opacity:.25}
+      .metro-map[data-active-line="blue"] .station-marker:not([data-lines~="blue"]),.metro-map[data-active-line="red"] .station-marker:not([data-lines~="red"]),.metro-map[data-active-line="light-green"] .station-marker:not([data-lines~="light-green"]),.metro-map[data-active-line="green"] .station-marker:not([data-lines~="green"]),.metro-map[data-active-line="yellow"] .station-marker:not([data-lines~="yellow"]){opacity:.25}
+      .metro-map[data-active-line="blue"] .line-key:not(.blue),.metro-map[data-active-line="red"] .line-key:not(.red),.metro-map[data-active-line="light-green"] .line-key:not(.light-green),.metro-map[data-active-line="green"] .line-key:not(.green),.metro-map[data-active-line="yellow"] .line-key:not(.yellow){opacity:.35}
+      .line-key{transition:opacity .2s}
+      .station-tooltip{pointer-events:none}
+      .station-tooltip-panel{fill:#111a25;stroke:#e5e7eb;stroke-width:18}
+      .station-tooltip-title{font-size:132px;font-weight:800}
+      .station-tooltip-line{font-size:92px;font-weight:650}
+      .station-tooltip-badge{fill:#263a36;stroke:#4ade80;stroke-width:10}
+      .station-tooltip-badge-text{fill:#eaf7ed;font-size:76px;font-weight:800;letter-spacing:5px}
+    </style>
+  </defs>
+  <rect x="-4800" y="-5200" width="9600" height="10800" fill="#0b1018"/>
+  <rect x="-4800" y="-5200" width="9600" height="10800" fill="url(#astra-grid)"/>
+  <text x="-4400" y="-4890" class="map-kicker">MTR / ASTRA</text>
+  <text x="-4400" y="-4640" class="map-heading">MTR ASTRA — METRO NETWORK</text>
+  <text x="4400" y="-4840" text-anchor="end" class="map-note">SCHEMATIC NETWORK · OCTILINEAR ROUTES</text>
+  <g transform="translate(4200 -4610)" aria-label="Compass rose">
+    <path d="M0 -150V150M-150 0H150" class="compass-line"/>
+    <path d="M0 -185 34 -105H-34Z" fill="#eab308"/>
+    <text class="compass" x="0" y="-230">N</text>
+    <text class="compass" x="0" y="250">S</text>
+    <text class="compass" x="-220" y="26">W</text>
+    <text class="compass" x="220" y="26">E</text>
+  </g>
+
+  <g aria-label="Rail routes">
+    <path class="route blue" aria-label="MRT Blue Line" d="M 1213 -4362 H 1198 V -2993 H 924 V -2653 H 367 V -1982 H -315 V -1613 H -734 V -1282 H -833 V -830 H -214 V -456 H 80 V -100 H 85 V 267 H 5 V 764 H -35 V 1121 H 5 H -228 V 1461 H -704 V 1687 H -1007 V 1970 H -1355 V 2470 H -3490 V 2750 H -4291 V 1967"/>
+    <path class="route red" aria-label="MRT Red Line" d="M -274 1979 H -1007 V 1970 H -1270 V 1322 H -1206 H -1242 V 749 H -1270 V 606 H -910 V 630 H -395 V 764 H 5 H 45 V 1121 H 5 H 251 V 1652 H -274 V 1979"/>
+    <path class="route light-green" aria-label="MRT Light Green Line" d="M 4049 -1748 H 2553 V -1557 H 1967 H 1218 V -1337 H 720 V -1250 H 22 V -1330 H -734 V -1282 H -1627 V -1364"/>
+    <path class="route green" aria-label="MRT Green Line" d="M 4049 -1748 V -1798 H 2603 V -1607 H 2017 H 1268 V -1387 H 770 V -1300 H 72 V -1380 H 22 V -1330 H -360 V -981 H -214 V -456 H -207 V 132 H -467 V 326 V 285 H -767 V 358 H -767 H -1242 V 749 H -1140 V 1900 H -1007 V 1970 H -1007 V 2374 H -268 V 2374 H -268 H 735 V 2882 H 394 V 3529 H 272 V 4217 H -554 V 4493"/>
+    <path class="route yellow" aria-label="MRT Yellow Line" d="M -2448 586 H -2351 V 219 H -1809 V 171 H -1473 V 72 H -767 V 358 V 395 H -467 V 326 H -121 V 290 H 85 V 267 H 308 V 474 H 301 V 717 H 762 V 630 H 772 V 368"/>
+  </g>
+
+  <g aria-label="Station markers">
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Timberbound Dunes — MRT Blue Line [1] northern terminus (1213, -4362)</title><circle class="station-dot" cx="1213" cy="-4362" r="34"/><circle class="terminal-badge" cx="1030" cy="-4362" r="72"/><text class="terminal-number" x="1030" y="-4362">1</text></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Meander Oasis — MRT Blue Line (1198, -2993)</title><circle class="station-dot" cx="1198" cy="-2993" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Acacia Crest — MRT Blue Line (924, -2653)</title><circle class="station-dot" cx="924" cy="-2653" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Baobab Ridge — MRT Blue Line (367, -1982)</title><circle class="station-dot" cx="367" cy="-1982" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Canopy Hollow — MRT Blue Line (-315, -1613)</title><circle class="station-dot" cx="-315" cy="-1613" r="30"/></g>
+    <g class="station-marker interchange" data-lines="blue light-green" tabindex="0"><title>The Abyssal Vault — MRT Blue Line and MRT Light Green Line interchange (-734, -1282)</title><circle class="interchange-halo" cx="-734" cy="-1282" r="96"/><circle class="interchange-inner" cx="-734" cy="-1282" r="62"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Sunken Reef — MRT Blue Line (-833, -830)</title><circle class="station-dot" cx="-833" cy="-830" r="30"/></g>
+    <g class="station-marker interchange abandoned" data-lines="blue green" tabindex="0"><title>Whispering Sands — MRT Blue Line and MRT Green Line interchange; abandoned station (-214, -456)</title><circle class="abandoned-ring" cx="-214" cy="-456" r="132"/><circle class="interchange-halo" cx="-214" cy="-456" r="96"/><circle class="interchange-inner" cx="-214" cy="-456" r="62"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Sandbar Marina — MRT Blue Line (80, -100)</title><circle class="station-dot" cx="80" cy="-100" r="30"/></g>
+    <g class="station-marker interchange" data-lines="blue yellow" tabindex="0"><title>Astra Central — MRT Blue Line and MRT Yellow Line interchange (85, 267)</title><circle class="interchange-halo" cx="85" cy="267" r="96"/><circle class="interchange-inner" cx="85" cy="267" r="62"/></g>
+    <g class="station-marker interchange" data-lines="blue red" tabindex="0"><title>Sandstone Wells — MRT Blue Line and MRT Red Line interchange (5, 764)</title><circle class="interchange-halo" cx="5" cy="764" r="96"/><circle class="interchange-inner" cx="5" cy="764" r="62"/></g>
+    <g class="station-marker interchange" data-lines="blue red" tabindex="0"><title>Mirage Junction — MRT Blue Line and MRT Red Line interchange (5, 1121)</title><circle class="interchange-halo" cx="5" cy="1121" r="96"/><circle class="interchange-inner" cx="5" cy="1121" r="62"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Dune Ridge — MRT Blue Line (-228, 1461)</title><circle class="station-dot" cx="-228" cy="1461" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Sunbaked Oasis — MRT Blue Line (-704, 1687)</title><circle class="station-dot" cx="-704" cy="1687" r="30"/></g>
+    <g class="station-marker interchange" data-lines="blue red green" tabindex="0"><title>Ender’s Edge — MRT Blue Line, MRT Red Line, and MRT Green Line three-line interchange (-1007, 1970)</title><rect class="triple-pill" x="-1165" y="1908" width="316" height="124" rx="62"/><circle class="triple-core" cx="-1090" cy="1970" r="18"/><circle class="triple-core" cx="-1007" cy="1970" r="18"/><circle class="triple-core" cx="-924" cy="1970" r="18"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Amber Wheat Junction — MRT Blue Line (-1355, 2470)</title><circle class="station-dot" cx="-1355" cy="2470" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Lantern Shore — MRT Blue Line (-3490, 2750)</title><circle class="station-dot" cx="-3490" cy="2750" r="30"/></g>
+    <g class="station-marker" data-lines="blue" tabindex="0"><title>Lakebend Jungle — MRT Blue Line [2] southern terminus (-4291, 1967)</title><circle class="station-dot" cx="-4291" cy="1967" r="34"/><circle class="terminal-badge" cx="-4105" cy="1967" r="72"/><text class="terminal-number" x="-4105" y="1967">2</text></g>
+
+    <g class="station-marker" data-lines="red" tabindex="0"><title>Solstice Shoals — MRT Red Line loop [3] / [4] start and return (-274, 1979)</title><circle class="station-dot" cx="-274" cy="1979" r="34"/><circle class="terminal-badge" cx="-390" cy="1850" r="72"/><text class="terminal-number" x="-390" y="1850">3</text><circle class="terminal-badge" cx="-160" cy="1850" r="72"/><text class="terminal-number" x="-160" y="1850">4</text></g>
+    <g class="station-marker" data-lines="red" tabindex="0"><title>Tempest Reach — MRT Red Line (-1206, 1322)</title><circle class="station-dot" cx="-1206" cy="1322" r="30"/></g>
+    <g class="station-marker interchange" data-lines="red green" tabindex="0"><title>Coral Inlet — MRT Red Line and MRT Green Line interchange (-1242, 749)</title><circle class="interchange-halo" cx="-1242" cy="749" r="96"/><circle class="interchange-inner" cx="-1242" cy="749" r="62"/></g>
+    <g class="station-marker" data-lines="red" tabindex="0"><title>Dreiton — MRT Red Line (-910, 606)</title><circle class="station-dot" cx="-910" cy="606" r="30"/></g>
+    <g class="station-marker" data-lines="red" tabindex="0"><title>Eldermoor — MRT Red Line (-395, 630)</title><circle class="station-dot" cx="-395" cy="630" r="30"/></g>
+    <g class="station-marker" data-lines="red" tabindex="0"><title>Meridian Point — MRT Red Line (251, 1652)</title><circle class="station-dot" cx="251" cy="1652" r="30"/></g>
+
+    <g class="station-marker interchange" data-lines="light-green green" tabindex="0"><title>Astra Mansion — MRT Light Green Line [5] and MRT Green Line [7] interchange and shared terminus (4049, -1748)</title><circle class="interchange-halo" cx="4049" cy="-1748" r="96"/><circle class="interchange-inner" cx="4049" cy="-1748" r="62"/><circle class="terminal-badge" cx="4250" cy="-1840" r="72"/><text class="terminal-number" x="4250" y="-1840">5</text><circle class="terminal-badge" cx="4250" cy="-1650" r="72"/><text class="terminal-number" x="4250" y="-1650">7</text></g>
+    <g class="station-marker" data-lines="light-green" tabindex="0"><title>Highpeak — MRT Light Green Line (2553, -1557)</title><circle class="station-dot" cx="2553" cy="-1557" r="30"/></g>
+    <g class="station-marker" data-lines="light-green" tabindex="0"><title>Oakridge — MRT Light Green Line (1967, -1557)</title><circle class="station-dot" cx="1967" cy="-1557" r="30"/></g>
+    <g class="station-marker" data-lines="light-green" tabindex="0"><title>Greenwood — MRT Light Green Line (1218, -1337)</title><circle class="station-dot" cx="1218" cy="-1337" r="30"/></g>
+    <g class="station-marker" data-lines="light-green" tabindex="0"><title>Riverbend — MRT Light Green Line (720, -1250)</title><circle class="station-dot" cx="720" cy="-1250" r="30"/></g>
+    <g class="station-marker interchange" data-lines="light-green green" tabindex="0"><title>Prairie Junction — MRT Light Green Line and MRT Green Line interchange (22, -1330)</title><circle class="interchange-halo" cx="22" cy="-1330" r="96"/><circle class="interchange-inner" cx="22" cy="-1330" r="62"/></g>
+    <g class="station-marker" data-lines="light-green" tabindex="0"><title>Sunspire — MRT Light Green Line [6] southern terminus (-1627, -1364)</title><circle class="station-dot" cx="-1627" cy="-1364" r="34"/><circle class="terminal-badge" cx="-1445" cy="-1364" r="72"/><text class="terminal-number" x="-1445" y="-1364">6</text></g>
+
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Laylaton — MRT Green Line (-360, -981)</title><circle class="station-dot" cx="-360" cy="-981" r="30"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Temple of Astra — MRT Green Line (-207, 132)</title><circle class="station-dot" cx="-207" cy="132" r="30"/></g>
+    <g class="station-marker interchange" data-lines="green yellow" tabindex="0"><title>Hearthsand — MRT Green Line and MRT Yellow Line interchange (-467, 326)</title><circle class="interchange-halo" cx="-467" cy="326" r="96"/><circle class="interchange-inner" cx="-467" cy="326" r="62"/></g>
+    <g class="station-marker interchange" data-lines="green yellow" tabindex="0"><title>Sablemere — MRT Green Line and MRT Yellow Line interchange (-767, 358)</title><circle class="interchange-halo" cx="-767" cy="358" r="96"/><circle class="interchange-inner" cx="-767" cy="358" r="62"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Briarfield — MRT Green Line (-268, 2374)</title><circle class="station-dot" cx="-268" cy="2374" r="30"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Hexfen — MRT Green Line (735, 2882)</title><circle class="station-dot" cx="735" cy="2882" r="30"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Fernwood — MRT Green Line (394, 3529)</title><circle class="station-dot" cx="394" cy="3529" r="30"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Moorhaven — MRT Green Line (272, 4217)</title><circle class="station-dot" cx="272" cy="4217" r="30"/></g>
+    <g class="station-marker" data-lines="green" tabindex="0"><title>Thornholt — MRT Green Line [8] southern terminus (-554, 4493)</title><circle class="station-dot" cx="-554" cy="4493" r="34"/><circle class="terminal-badge" cx="-380" cy="4493" r="72"/><text class="terminal-number" x="-380" y="4493">8</text></g>
+
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Solara City — MRT Yellow Line [9] western terminus (-2448, 586)</title><circle class="station-dot" cx="-2448" cy="586" r="34"/><circle class="terminal-badge" cx="-2250" cy="586" r="72"/><text class="terminal-number" x="-2250" y="586">9</text></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Cliffspire — MRT Yellow Line (-2351, 219)</title><circle class="station-dot" cx="-2351" cy="219" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Deltara — MRT Yellow Line (-1809, 171)</title><circle class="station-dot" cx="-1809" cy="171" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Seabridge — MRT Yellow Line (-1473, 72)</title><circle class="station-dot" cx="-1473" cy="72" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Astra West — MRT Yellow Line (-121, 290)</title><circle class="station-dot" cx="-121" cy="290" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Jade Island — MRT Yellow Line (308, 474)</title><circle class="station-dot" cx="308" cy="474" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Astra National Park — MRT Yellow Line (301, 717)</title><circle class="station-dot" cx="301" cy="717" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Port Astra — MRT Yellow Line (762, 630)</title><circle class="station-dot" cx="762" cy="630" r="30"/></g>
+    <g class="station-marker" data-lines="yellow" tabindex="0"><title>Veraton — MRT Yellow Line [10] eastern terminus (772, 368)</title><circle class="station-dot" cx="772" cy="368" r="34"/><circle class="terminal-badge" cx="942" cy="368" r="72"/><text class="terminal-number" x="942" y="368">10</text></g>
+  </g>
+
+  <g aria-label="Station labels">
+    <text class="station-label label-major" data-lines="blue" x="1310" y="-4310">Timberbound Dunes</text>
+    <text class="station-label label-minor" data-lines="blue" x="1270" y="-2930">Meander Oasis</text>
+    <text class="station-label label-minor" data-lines="blue" x="990" y="-2580">Acacia Crest</text>
+    <text class="station-label label-minor" data-lines="blue" x="440" y="-1900">Baobab Ridge</text>
+    <text class="station-label label-minor" data-lines="blue" x="-250" y="-1650">Canopy Hollow</text>
+    <text class="station-label label-major" data-lines="blue light-green" x="-850" y="-1500" text-anchor="end">The Abyssal Vault</text>
+    <text class="station-label label-minor" data-lines="blue" x="-900" y="-760" text-anchor="end">Sunken Reef</text>
+    <text class="station-label label-minor" data-lines="blue green" x="-100" y="-650">Whispering Sands</text>
+    <text class="abandoned-label label-minor" data-lines="blue green" x="50" y="-415">(Abandoned)</text>
+    <text class="station-label label-minor" data-lines="blue" x="700" y="-400">Sandbar Marina</text>
+    <text class="station-label label-major" data-lines="blue yellow" x="500" y="-200">Astra Central</text>
+    <text class="station-label label-minor" data-lines="blue red" x="1200" y="700">Sandstone Wells</text>
+    <text class="station-label label-minor" data-lines="blue red" x="110" y="1190">Mirage Junction</text>
+    <text class="station-label label-minor" data-lines="blue" x="-1300" y="1390" text-anchor="end">Dune Ridge</text>
+    <text class="station-label label-minor" data-lines="blue" x="-1950" y="1700">Sunbaked Oasis</text>
+    <text class="station-label label-major" data-lines="blue red green" x="-2100" y="1990">Ender’s Edge</text>
+    <text class="station-label label-minor" data-lines="blue" x="-1270" y="2610">Amber Wheat Junction</text>
+    <text class="station-label label-minor" data-lines="blue" x="-3600" y="2890" text-anchor="end">Lantern Shore</text>
+    <text class="station-label label-major" data-lines="blue" x="-4150" y="1830">Lakebend Jungle</text>
+
+    <text class="station-label label-major" data-lines="red" x="-270" y="2180" text-anchor="middle">Solstice Shoals</text>
+    <text class="station-label label-minor" data-lines="red" x="-1500" y="1150" text-anchor="end">Tempest Reach</text>
+    <text class="station-label label-minor" data-lines="red green" x="-2200" y="900" text-anchor="end">Coral Inlet</text>
+    <text class="station-label label-minor" data-lines="red" x="-1000" y="500" text-anchor="end">Dreiton</text>
+    <text class="station-label label-minor" data-lines="red" x="350" y="250">Eldermoor</text>
+    <text class="station-label label-minor" data-lines="red" x="300" y="1580">Meridian Point</text>
+
+    <text class="station-label label-major" data-lines="light-green green" x="3930" y="-1530" text-anchor="end">Astra Mansion</text>
+    <text class="station-label label-minor" data-lines="light-green" x="2600" y="-1250">Highpeak</text>
+    <text class="station-label label-minor" data-lines="light-green" x="1930" y="-1700" text-anchor="end">Oakridge</text>
+    <text class="station-label label-minor" data-lines="light-green" x="1260" y="-1260">Greenwood</text>
+    <text class="station-label label-minor" data-lines="light-green" x="1200" y="-1000">Riverbend</text>
+    <text class="station-label label-minor" data-lines="light-green green" x="100" y="-850">Prairie Junction</text>
+    <text class="station-label label-major" data-lines="light-green" x="-1700" y="-1800" text-anchor="end">Sunspire</text>
+
+    <text class="station-label label-minor" data-lines="green" x="-280" y="-1080">Laylaton</text>
+    <text class="station-label label-minor" data-lines="green" x="1500" y="-100">Temple of Astra</text>
+    <text class="station-label label-minor" data-lines="green yellow" x="-500" y="130" text-anchor="end">Hearthsand</text>
+    <text class="station-label label-minor" data-lines="green yellow" x="-1450" y="850" text-anchor="end">Sablemere</text>
+    <text class="station-label label-minor" data-lines="green" x="800" y="2500">Briarfield</text>
+    <text class="station-label label-minor" data-lines="green" x="800" y="2810">Hexfen</text>
+    <text class="station-label label-minor" data-lines="green" x="450" y="3660">Fernwood</text>
+    <text class="station-label label-minor" data-lines="green" x="350" y="4380">Moorhaven</text>
+    <text class="station-label label-major" data-lines="green" x="-650" y="4620" text-anchor="end">Thornholt</text>
+
+    <text class="station-label label-major" data-lines="yellow" x="-2530" y="520" text-anchor="end">Solara City</text>
+    <text class="station-label label-minor" data-lines="yellow" x="-2450" y="-150">Cliffspire</text>
+    <text class="station-label label-minor" data-lines="yellow" x="-1810" y="-280">Deltara</text>
+    <text class="station-label label-minor" data-lines="yellow" x="-1480" y="-80">Seabridge</text>
+    <text class="station-label label-minor" data-lines="yellow" x="250" y="0">Astra West</text>
+    <text class="station-label label-minor" data-lines="yellow" x="1100" y="450">Jade Island</text>
+    <text class="station-label label-minor" data-lines="yellow" x="350" y="950">Astra National Park</text>
+    <text class="station-label label-minor" data-lines="yellow" x="2300" y="700">Port Astra</text>
+    <text class="station-label label-major" data-lines="yellow" x="2000" y="150">Veraton</text>
+  </g>
+
+  <g aria-label="Line legend">
+    <rect class="legend-panel" x="-4450" y="4770" width="8900" height="700" rx="52"/>
+    <text class="legend-title" x="-4260" y="4935">LINES &amp; WAYFINDING</text>
+    <g class="line-key blue" tabindex="0" role="button" aria-label="Toggle highlight for MRT Blue Line" aria-pressed="false">
+      <rect class="key-outline" x="-4300" y="4980" width="1650" height="270" rx="40"/>
+      <circle class="legend-badge" cx="-4180" cy="5100" r="58"/><text class="legend-badge-text" x="-4180" y="5100">1</text>
+      <circle class="legend-badge" cx="-4040" cy="5100" r="58"/><text class="legend-badge-text" x="-4040" y="5100">2</text>
+      <path class="route blue" d="M-3930 5100H-3650"/><text class="legend-name" x="-3590" y="5140">MRT Blue</text>
+    </g>
+    <g class="line-key red" tabindex="0" role="button" aria-label="Toggle highlight for MRT Red Line" aria-pressed="false">
+      <rect class="key-outline" x="-2540" y="4980" width="1650" height="270" rx="40"/>
+      <circle class="legend-badge" cx="-2420" cy="5100" r="58"/><text class="legend-badge-text" x="-2420" y="5100">3</text>
+      <circle class="legend-badge" cx="-2280" cy="5100" r="58"/><text class="legend-badge-text" x="-2280" y="5100">4</text>
+      <path class="route red" d="M-2170 5100H-1890"/><text class="legend-name" x="-1830" y="5140">MRT Red</text>
+    </g>
+    <g class="line-key light-green" tabindex="0" role="button" aria-label="Toggle highlight for MRT Light Green Line" aria-pressed="false">
+      <rect class="key-outline" x="-780" y="4980" width="1650" height="270" rx="40"/>
+      <circle class="legend-badge" cx="-660" cy="5100" r="58"/><text class="legend-badge-text" x="-660" y="5100">5</text>
+      <circle class="legend-badge" cx="-520" cy="5100" r="58"/><text class="legend-badge-text" x="-520" y="5100">6</text>
+      <path class="route light-green" d="M-410 5100H-130"/><text class="legend-name" x="-70" y="5140">MRT Light Green</text>
+    </g>
+    <g class="line-key green" tabindex="0" role="button" aria-label="Toggle highlight for MRT Green Line" aria-pressed="false">
+      <rect class="key-outline" x="980" y="4980" width="1650" height="270" rx="40"/>
+      <circle class="legend-badge" cx="1100" cy="5100" r="58"/><text class="legend-badge-text" x="1100" y="5100">7</text>
+      <circle class="legend-badge" cx="1240" cy="5100" r="58"/><text class="legend-badge-text" x="1240" y="5100">8</text>
+      <path class="route green" d="M1350 5100H1630"/><text class="legend-name" x="1690" y="5140">MRT Green</text>
+    </g>
+    <g class="line-key yellow" tabindex="0" role="button" aria-label="Toggle highlight for MRT Yellow Line" aria-pressed="false">
+      <rect class="key-outline" x="2740" y="4980" width="1650" height="270" rx="40"/>
+      <circle class="legend-badge" cx="2860" cy="5100" r="58"/><text class="legend-badge-text" x="2860" y="5100">9</text>
+      <circle class="legend-badge" cx="3000" cy="5100" r="58"/><text class="legend-badge-text" x="3000" y="5100">10</text>
+      <path class="route yellow" d="M3160 5100H3440"/><text class="legend-name" x="3500" y="5140">MRT Yellow</text>
+    </g>
+    <g transform="translate(-2100 5350)">
+      <circle class="interchange-halo" cx="0" cy="0" r="82"/><circle class="interchange-inner" cx="0" cy="0" r="52"/>
+      <text class="legend-detail" x="140" y="32">Interchange</text>
+      <circle class="abandoned-ring" cx="1220" cy="0" r="82"/>
+      <text class="legend-detail" x="1360" y="32">Abandoned station</text>
+    </g>
+  </g>
+  <g class="station-tooltip" id="station-tooltip" visibility="hidden" aria-hidden="true"></g>
+  <script><![CDATA[
+    (() => {
+      const svg = document.documentElement;
+      const ns = 'http://www.w3.org/2000/svg';
+      const lineInfo = {
+        blue: { name: 'MRT Blue', color: '#3b82f6' },
+        red: { name: 'MRT Red', color: '#ef4444' },
+        'light-green': { name: 'MRT Light Green', color: '#4ade80' },
+        green: { name: 'MRT Green', color: '#16a34a' },
+        yellow: { name: 'MRT Yellow', color: '#eab308' }
+      };
+      const lineKeys = Array.from(svg.querySelectorAll('.line-key'));
+      const tooltip = svg.querySelector('#station-tooltip');
+      const activePointers = new Set();
+      let activeStation = null;
+
+      function element(name, className, attributes) {
+        const node = document.createElementNS(ns, name);
+        if (className) node.setAttribute('class', className);
+        Object.entries(attributes || {}).forEach(([key, value]) => node.setAttribute(key, value));
+        return node;
+      }
+
+      function send(message) {
+        if (window.parent !== window) window.parent.postMessage(message, '*');
+      }
+
+      function hideTooltip() {
+        activeStation = null;
+        tooltip.setAttribute('visibility', 'hidden');
+        tooltip.setAttribute('aria-hidden', 'true');
+      }
+
+      function showTooltip(marker) {
+        activeStation = marker;
+        tooltip.replaceChildren();
+        const title = marker.querySelector('title')?.textContent || 'Station';
+        const name = title.split(' — ')[0];
+        const lineIds = (marker.getAttribute('data-lines') || '').split(/\s+/).filter(Boolean);
+        const point = marker.querySelector('.station-dot, .interchange-halo, .triple-pill, .abandoned-ring');
+        if (!point) return;
+        const bounds = point.getBBox();
+        const centerX = bounds.x + bounds.width / 2;
+        const centerY = bounds.y + bounds.height / 2;
+        const view = svg.viewBox.baseVal;
+        const width = 2700;
+        const height = 650;
+        const x = Math.max(view.x, Math.min(view.x + view.width - width, centerX + 150));
+        const y = Math.max(view.y, Math.min(view.y + view.height - height, centerY - height - 90));
+
+        tooltip.append(element('rect', 'station-tooltip-panel', { x, y, width, height, rx: 46 }));
+        const heading = element('text', 'station-tooltip-title', { x: x + 80, y: y + 150 });
+        heading.textContent = name;
+        tooltip.append(heading);
+
+        const slotWidth = (width - 160) / Math.max(lineIds.length, 1);
+        lineIds.forEach((lineId, index) => {
+          const line = lineInfo[lineId];
+          if (!line) return;
+          const lineX = x + 80 + index * slotWidth;
+          tooltip.append(element('circle', '', { cx: lineX + 30, cy: y + 315, r: 30, fill: line.color }));
+          const label = element('text', 'station-tooltip-line', { x: lineX + 85, y: y + 345 });
+          label.textContent = line.name;
+          tooltip.append(label);
+        });
+
+        const badges = [];
+        if (/terminus|loop \[/.test(title.toLowerCase())) badges.push('TERMINUS');
+        if (marker.classList.contains('interchange')) badges.push('INTERCHANGE');
+        if (marker.classList.contains('abandoned')) badges.push('ABANDONED');
+        if (badges.length) {
+          const badgeText = badges.join('  ·  ');
+          const badgeWidth = Math.min(width - 160, Math.max(510, badgeText.length * 52));
+          tooltip.append(element('rect', 'station-tooltip-badge', {
+            x: x + 80,
+            y: y + 440,
+            width: badgeWidth,
+            height: 125,
+            rx: 24
+          }));
+          const badge = element('text', 'station-tooltip-badge-text', { x: x + 125, y: y + 526 });
+          badge.textContent = badgeText;
+          tooltip.append(badge);
+        }
+        tooltip.setAttribute('visibility', 'visible');
+        tooltip.setAttribute('aria-hidden', 'false');
+      }
+
+      lineKeys.forEach(key => {
+        const activate = () => {
+          const lineId = Array.from(key.classList).find(name => Object.prototype.hasOwnProperty.call(lineInfo, name));
+          const selected = svg.getAttribute('data-active-line') === lineId ? '' : lineId;
+          if (selected) svg.setAttribute('data-active-line', selected);
+          else svg.removeAttribute('data-active-line');
+          lineKeys.forEach(item => {
+            const itemLine = Array.from(item.classList).find(name => Object.prototype.hasOwnProperty.call(lineInfo, name));
+            item.setAttribute('aria-pressed', String(itemLine === selected));
+          });
+        };
+        key.addEventListener('click', activate);
+        key.addEventListener('keydown', event => {
+          if (event.key !== 'Enter' && event.key !== ' ') return;
+          event.preventDefault();
+          key.click();
+        });
+      });
+
+      svg.addEventListener('pointerover', event => {
+        const marker = event.target.closest('.station-marker');
+        if (marker && marker !== activeStation) showTooltip(marker);
+      });
+      svg.addEventListener('pointerout', event => {
+        if (!activeStation || activeStation.contains(event.relatedTarget)) return;
+        if (event.target.closest('.station-marker') === activeStation) hideTooltip();
+      });
+      svg.addEventListener('focusin', event => {
+        const marker = event.target.closest('.station-marker');
+        if (marker) showTooltip(marker);
+      });
+      svg.addEventListener('focusout', event => {
+        if (activeStation && !activeStation.contains(event.relatedTarget)) hideTooltip();
+      });
+
+      svg.addEventListener('pointerdown', event => {
+        if (event.button !== 0 || event.target.closest('.line-key')) return;
+        event.preventDefault();
+        activePointers.add(event.pointerId);
+        svg.setPointerCapture(event.pointerId);
+        send({
+          type: 'mtr-astra-pointer-down',
+          pointerId: event.pointerId,
+          x: event.clientX,
+          y: event.clientY,
+          width: svg.clientWidth || window.innerWidth,
+          height: svg.clientHeight || window.innerHeight,
+          local: true
+        });
+      });
+      svg.addEventListener('pointermove', event => {
+        if (!activePointers.has(event.pointerId)) return;
+        send({
+          type: 'mtr-astra-pointer-move',
+          pointerId: event.pointerId,
+          x: event.clientX,
+          y: event.clientY,
+          width: svg.clientWidth || window.innerWidth,
+          height: svg.clientHeight || window.innerHeight,
+          local: true
+        });
+      });
+      const finishPointer = event => {
+        if (!activePointers.has(event.pointerId)) return;
+        activePointers.delete(event.pointerId);
+        send({ type: 'mtr-astra-pointer-up', pointerId: event.pointerId });
+      };
+      svg.addEventListener('pointerup', finishPointer);
+      svg.addEventListener('pointercancel', finishPointer);
+      svg.addEventListener('lostpointercapture', finishPointer);
+
+      svg.addEventListener('wheel', event => {
+        event.preventDefault();
+        send({
+          type: 'mtr-astra-wheel',
+          x: event.clientX,
+          y: event.clientY,
+          width: svg.clientWidth || window.innerWidth,
+          height: svg.clientHeight || window.innerHeight,
+          deltaY: event.deltaY
+        });
+      }, { passive: false });
+      svg.addEventListener('dblclick', event => {
+        if (event.target.closest('.line-key')) return;
+        event.preventDefault();
+        send({
+          type: 'mtr-astra-double-click',
+          x: event.clientX,
+          y: event.clientY,
+          width: svg.clientWidth || window.innerWidth,
+          height: svg.clientHeight || window.innerHeight
+        });
+      });
+
+      window.addEventListener('message', event => {
+        if (event.source !== window.parent || !event.data) return;
+        if (event.data.type === 'mtr-astra-view') {
+          svg.classList.toggle('show-minor-labels', event.data.zoom >= 1.25);
+        } else if (event.data.type === 'mtr-astra-pan-state') {
+          svg.classList.toggle('is-panning', Boolean(event.data.dragging));
+        }
+      });
+    })();
+  ]]></script>
+</svg>

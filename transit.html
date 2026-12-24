@@ -1,0 +1,1469 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091522">
+  <title>Transit Archive — Lee Jun Terry</title>
+  <meta name="description" content="A rolling stock showcase documenting rail systems across Dubai, Taiwan and Singapore, part of Lee Jun Terry's Transport851 digital documentation work.">
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('journey-theme')||'dark'}catch(e){}</script>
+</head>
+<body class="transit-page" id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Back to Lee Jun Terry's portfolio">
+      <img src="assets/images/rail-logo.jpg" alt="">
+      <span>LEE JUN TERRY <i>/</i> TRANSIT ARCHIVE</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="index.html">Portfolio</a>
+      <a href="#taiwan-edition">Taiwan Edition</a>
+      <a href="#singapore-edition">Singapore Edition</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <span class="sun" aria-hidden="true">☼</span><span class="toggle-knob"></span><span class="moon" aria-hidden="true">☾</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" inert hidden>
+    <a href="index.html">Back to portfolio <span>HOME</span></a>
+    <a href="#taiwan-edition">Taiwan Edition <span>01</span></a>
+    <a href="#singapore-edition">Singapore Edition <span>02</span></a>
+  </nav>
+
+  <main class="transit-main">
+    <section class="transit-intro">
+      <p class="section-kicker"><span>TRANSPORT851</span><span>DIGITAL DOCUMENTATION</span><i></i><span>ROLLING STOCK ARCHIVE</span></p>
+      <h1>Transit, in<br><em>closer detail.</em></h1>
+      <p class="transit-intro-copy">A growing showcase from my Transport851 digital documentation work. Explore the trains behind each network, with concise fleet notes and technical specifications. Photos and episode links are placeholders until each feature is documented.</p>
+    </section>
+
+    <div class="edition-filters" role="group" aria-label="Filter rolling stock by edition">
+      <button class="edition-filter" type="button" data-edition-filter="all" aria-pressed="true">All Editions</button>
+      <button class="edition-filter" type="button" data-edition-filter="dubai" aria-pressed="false">Dubai Edition</button>
+      <button class="edition-filter" type="button" data-edition-filter="bangkok" aria-pressed="false">Bangkok Edition</button>
+      <button class="edition-filter" type="button" data-edition-filter="malaysia" aria-pressed="false">Malaysia Edition</button>
+      <button class="edition-filter" type="button" data-edition-filter="singapore" aria-pressed="false">Singapore Edition</button>
+      <button class="edition-filter" type="button" data-edition-filter="taiwan" aria-pressed="false">Taiwan Edition</button>
+      <button class="edition-filter" type="button" data-edition-filter="minecraft" aria-pressed="false">Minecraft Edition</button>
+    </div>
+
+    <section class="edition-group" id="taiwan-edition" data-edition-group="taiwan" aria-labelledby="taiwan-title">
+      <div class="edition-heading">
+        <div class="edition-heading-title-row">
+          <h2 id="taiwan-title">Taiwan Edition <span class="line-badge" style="--line-color:#e8a34c">TAIWAN</span></h2>
+          <button class="system-map-button" type="button" data-system-map="taiwan" aria-haspopup="dialog">View System Map</button>
+        </div>
+        <p>Seven Taiwanese transit systems, their operational lines, and rolling-stock specifications in English and Traditional Chinese.</p>
+      </div>
+
+      <div class="taiwan-subfilters" role="group" aria-label="Filter Taiwan transit systems">
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="all" aria-pressed="true">All</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="taipei" aria-pressed="false">Taipei Metro</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="new-taipei" aria-pressed="false">New Taipei Metro</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="taoyuan" aria-pressed="false">Taoyuan MRT</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="taiwan-railway" aria-pressed="false">Taiwan Railway</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="thsr" aria-pressed="false">THSR</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="taichung" aria-pressed="false">Taichung Metro</button>
+        <button class="taiwan-subfilter" type="button" data-taiwan-filter="kaohsiung" aria-pressed="false">Kaohsiung Metro</button>
+      </div>
+      <div id="taiwan-systems-container" aria-live="polite"></div>
+
+      <div class="taiwan-subseries" data-taiwan-subseries="taipei">
+        <h3 class="taiwan-subseries-title">Taipei</h3>
+      <section class="system-block" aria-labelledby="thsr-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#e7a24b">THSR</span>
+          <h3 id="thsr-title">Taiwan High Speed Rail</h3>
+          <p>Western corridor · Taipei to Kaohsiung</p>
+        </div>
+        <div class="rolling-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="train-art" style="--train-accent:#e7a24b">
+              <span class="photo-placeholder">PHOTO PLACEHOLDER</span>
+              <svg viewBox="0 0 440 150" role="img" aria-label="Vector illustration placeholder of a high-speed train">
+                <path class="train-rail" d="M22 126h396"/>
+                <path class="train-body" d="M48 103V77q0-12 15-19l41-19h232q28 0 45 21l17 20v23q0 11-12 11H61q-13 0-13-11Z"/>
+                <path class="train-stripe" d="M53 91h344v10H53z"/>
+                <path class="train-window" d="m109 48-37 18q-8 4-8 13h54V48zM128 48h39v31h-39zM176 48h39v31h-39zM224 48h39v31h-39zM272 48h39v31h-39zM320 48h18q19 0 32 15l11 16h-61z"/>
+                <circle class="train-wheel" cx="105" cy="116" r="10"/><circle class="train-wheel" cx="353" cy="116" r="10"/>
+              </svg>
+              <span class="train-art-label">ILLUSTRATION · 700T SERIES</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>TAIWAN · HIGH SPEED</span><span>DOCUMENTATION UPCOMING</span></div>
+              <h4 class="train-card-title">THSR 700T</h4>
+              <ul class="train-highlights">
+                <li>12-car fixed formation</li>
+                <li>Built by a Japanese industrial consortium</li>
+                <li>Entered service: 2007</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder">YouTube episode link — add URL</span>
+              </div>
+              <dl class="train-specs" hidden>
+                <div><dt>Manufacturer</dt><dd>Kawasaki Heavy Industries, Hitachi and Nippon Sharyo consortium</dd></div>
+                <div><dt>Car Formation</dt><dd>12 cars per trainset</dd></div>
+                <div><dt>Max Speed</dt><dd>300 km/h in passenger service</dd></div>
+                <div><dt>Traction &amp; Power</dt><dd>25 kV AC overhead supply; VVVF-controlled AC induction motors</dd></div>
+                <div><dt>Doors per Car</dt><dd>2 passenger doors per side</dd></div>
+                <div><dt>Signaling System</dt><dd>ATC (Automatic Train Control)</dd></div>
+                <div><dt>Edition Video/Documentation Status</dt><dd>Upcoming · Transport851 episode and photo documentation to be added</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+      </div>
+
+      <div class="taiwan-subseries" data-taiwan-subseries="taichung">
+        <h3 class="taiwan-subseries-title">Taichung</h3>
+      <section class="system-block" aria-labelledby="taichung-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#63c993">GREEN LINE</span>
+          <h3 id="taichung-title">Taichung MRT</h3>
+          <p>Green Line · Beitun to HSR Taichung</p>
+        </div>
+        <div class="rolling-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="train-art" style="--train-accent:#63c993">
+              <span class="photo-placeholder">PHOTO PLACEHOLDER</span>
+              <svg viewBox="0 0 440 150" role="img" aria-label="Vector illustration placeholder of a metro train">
+                <path class="train-rail" d="M22 126h396"/>
+                <path class="train-body" d="M55 42h316q20 0 20 20v42q0 13-13 13H55q-13 0-13-13V55q0-13 13-13Z"/>
+                <path class="train-stripe" d="M44 91h347v11H44z"/>
+                <path class="train-window" d="M62 54h44v30H62zM115 54h42v30h-42zM166 54h42v30h-42zM217 54h42v30h-42zM268 54h42v30h-42zM319 54h44v30h-44z"/>
+                <circle class="train-wheel" cx="105" cy="116" r="9"/><circle class="train-wheel" cx="333" cy="116" r="9"/>
+              </svg>
+              <span class="train-art-label">ILLUSTRATION · GREEN LINE EMU</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>TAIWAN · URBAN METRO</span><span>DOCUMENTATION UPCOMING</span></div>
+              <h4 class="train-card-title">Taichung MRT Green Line EMU</h4>
+              <ul class="train-highlights">
+                <li>2-car driverless trainsets</li>
+                <li>Kawasaki Heavy Industries / Taiwan Rolling Stock</li>
+                <li>Entered service: 2021</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder">YouTube episode link — add URL</span>
+              </div>
+              <dl class="train-specs" hidden>
+                <div><dt>Manufacturer</dt><dd>Kawasaki Heavy Industries and Taiwan Rolling Stock Company</dd></div>
+                <div><dt>Car Formation</dt><dd>2 cars per trainset</dd></div>
+                <div><dt>Max Speed</dt><dd>80 km/h</dd></div>
+                <div><dt>Traction &amp; Power</dt><dd>750 V DC third rail; permanent-magnet synchronous traction motors</dd></div>
+                <div><dt>Doors per Car</dt><dd>3 passenger doors per side</dd></div>
+                <div><dt>Signaling System</dt><dd>Communications-based train control (CBTC), driverless operation</dd></div>
+                <div><dt>Edition Video/Documentation Status</dt><dd>Upcoming · Transport851 episode and photo documentation to be added</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+      </div>
+
+      <div class="taiwan-subseries" data-taiwan-subseries="kaohsiung">
+        <h3 class="taiwan-subseries-title">Kaohsiung Metro</h3>
+        <article class="edition-note-card">
+          <span class="line-badge" style="--line-color:#c44755">KMRT</span>
+          <h3>Kaohsiung Metro profiles</h3>
+          <p>Upcoming sub-series for Kaohsiung Metro rolling stock and network documentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="edition-group" id="singapore-edition" data-edition-group="singapore" aria-labelledby="singapore-title">
+      <div class="edition-heading">
+        <div class="edition-heading-title-row">
+          <h2 id="singapore-title">Singapore Edition</h2>
+          <button class="system-map-button" type="button" data-system-map="singapore" aria-haspopup="dialog">View System Map</button>
+        </div>
+        <p>Profiles of Singapore rolling stock, from legacy trains to new fleet introductions.</p>
+      </div>
+
+      <section class="system-block" aria-labelledby="nsewl-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#DC2626;color:#fff">NS · NORTH-SOUTH LINE</span>
+          <span class="line-badge" style="--line-color:#16A34A;color:#fff">EW · EAST-WEST LINE</span>
+          <h3 id="nsewl-title">North-South &amp; East-West Lines (NSEWL)</h3>
+          <p>NSL: 45.0 km, 27 stations · EWL: 56.7 km, 35 stations · Operated by SMRT Trains · 1,435 mm standard gauge · 750 V DC third rail · Moving-block Thales SelTrac Convergence CBTC.</p>
+        </div>
+
+        <section class="singapore-fleet-section" aria-labelledby="nsewl-decommissioned-title">
+          <h4 class="singapore-fleet-heading" id="nsewl-decommissioned-title">Decommissioned Fleet</h4>
+          <div class="rolling-stock-grid singapore-stock-grid">
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c151.jpg" alt="Kawasaki Heavy Industries C151 train at an elevated station" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-retired">DECOMMISSIONED · 1987–2025</span></div>
+                <h4 class="train-card-title">Kawasaki Heavy Industries C151 (1st Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 66 trainsets (396 cars)</li>
+                  <li>Singapore's pioneering MRT train</li>
+                  <li>Final day of service: 26 Sept 2025</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c151" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/oKvNolaURKY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c651.jpg" alt="Siemens C651 train at an underground station" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-retired">DECOMMISSIONED · 1995–2024</span></div>
+                <h4 class="train-card-title">Siemens C651 (2nd Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 19 trainsets</li>
+                  <li>Built by Siemens (Austria)</li>
+                  <li>Retired Nov 2024</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c651" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/sa0MYHt1rgQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c751b.jpg" alt="Kawasaki–Nippon Sharyo C751B train at an elevated station" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-retired">DECOMMISSIONED · 2000–2024</span></div>
+                <h4 class="train-card-title">Kawasaki–Nippon Sharyo C751B (3rd Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 21 trainsets</li>
+                  <li>IGBT-VVVF propulsion</li>
+                  <li>Retired Dec 2024</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c751b" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/J1KgXbL-m-w" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="singapore-fleet-section" aria-labelledby="nsewl-commissioned-title">
+          <h4 class="singapore-fleet-heading" id="nsewl-commissioned-title">Commissioned Fleet</h4>
+          <div class="rolling-stock-grid singapore-stock-grid">
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c151a.jpg" alt="Kawasaki and CSR Qingdao Sifang C151A train" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Kawasaki &amp; CSR Qingdao Sifang C151A (4th Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 35 trainsets</li>
+                  <li>Entered service 2011</li>
+                  <li>Fuji Electric IGBT-VVVF</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c151a" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/qTdwgbErG2w" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c151b.jpg" alt="Kawasaki and CSR Qingdao Sifang C151B train at an elevated station" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Kawasaki &amp; CSR Qingdao Sifang C151B (5th Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 45 trainsets</li>
+                  <li>Entered service 2017</li>
+                  <li>STARIS 2.0 dynamic route maps</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c151b" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/RMhgQrD-SK0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c151b-phm.jpg" alt="C151B PHM-upgraded train with distinctive red progress livery" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE · PHM UPGRADE</span></div>
+                <h4 class="train-card-title">Kawasaki &amp; CSR Qingdao Sifang C151B — Upgraded PHM (Train 649/650)</h4>
+                <ul class="train-highlights">
+                  <li>Upgraded C151B with smart Predictive Health Monitoring (PHM) diagnostic systems</li>
+                  <li>Returned to service June 2026</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c151b-phm" aria-controls="specifications-dialog">View Specifications</button>
+                  <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be explored — Footage Coming Soon</span>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/c151c.jpg" alt="Kawasaki and CRRC Qingdao Sifang C151C train" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Kawasaki &amp; CRRC Qingdao Sifang C151C (6th Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 12 trainsets</li>
+                  <li>Tip-up seats</li>
+                  <li>Entered service 2018</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-c151c" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/u5zeWirrQd4?t=2565" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/nsewl/r151.jpg" alt="Alstom Movia R151 train at an elevated station" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · NSEWL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Alstom Movia R151 (7th Generation)</h4>
+                <ul class="train-highlights">
+                  <li>6-car EMU · 106 trainsets (final set Sept 2026)</li>
+                  <li>Replaced C151, C651 &amp; C751B</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-r151" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/KWS_eF0L6ek" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </section>
+
+      <section class="system-block" aria-labelledby="bplrt-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#748477;color:#fff">BP · BUKIT PANJANG LRT</span>
+          <h3 id="bplrt-title">Bukit Panjang LRT (BPLRT)</h3>
+          <p>7.8 km, 13 operational stations · Operated by SMRT Light Rail · Automated People Mover (APM) · 600 V AC three-phase guideway · First opened 6 November 1999.</p>
+          <a class="system-map-button" href="https://youtu.be/KikiK-_RpPI" target="_blank" rel="noopener noreferrer">Watch BPLRT Trainspotting</a>
+        </div>
+
+        <section class="singapore-fleet-section" aria-labelledby="bplrt-decommissioned-title">
+          <h4 class="singapore-fleet-heading" id="bplrt-decommissioned-title">Decommissioned Fleet</h4>
+          <div class="rolling-stock-grid singapore-stock-grid bplrt-stock-grid bplrt-retired-grid">
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/bplrt/c801.jpg" alt="Bombardier Innovia APM 100 C801 train on the Bukit Panjang LRT" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · BPLRT</span><span class="singapore-status-pill singapore-status-retired">DECOMMISSIONED · 1999–2024</span></div>
+                <h4 class="train-card-title">Bombardier Innovia APM 100 C801 (1st Generation)</h4>
+                <ul class="train-highlights">
+                  <li>1–2 car APM · 19 cars</li>
+                  <li>Singapore's pioneering LRT fleet</li>
+                  <li>Final day of passenger service: 2024</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-bplrt-c801" data-video-url="https://youtu.be/5x8DfwJsrv0" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/5x8DfwJsrv0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="singapore-fleet-section" aria-labelledby="bplrt-commissioned-title">
+          <h4 class="singapore-fleet-heading" id="bplrt-commissioned-title">Commissioned Fleet</h4>
+          <div class="rolling-stock-grid singapore-stock-grid bplrt-stock-grid">
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/bplrt/c801a.jpg" alt="Bombardier Innovia APM 100 C801A train on the Bukit Panjang LRT" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · BPLRT</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Bombardier Innovia APM 100 C801A (2nd Generation)</h4>
+                <ul class="train-highlights">
+                  <li>1–2 car APM · 13 cars</li>
+                  <li>Entered service Nov 2014</li>
+                  <li>Upgraded HVAC &amp; interior</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-bplrt-c801a" data-video-url="https://youtu.be/vZisB5bQfuQ" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/vZisB5bQfuQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+            <article class="rolling-stock-card">
+              <div class="dubai-photo singapore-stock-photo">
+                <img src="assets/singapore/bplrt/c801b.jpg" alt="Alstom Bombardier Innovia APM 300R C801B train on the Bukit Panjang LRT" loading="lazy" decoding="async">
+              </div>
+              <div class="train-card-copy">
+                <div class="train-card-meta"><span>SINGAPORE · BPLRT</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+                <h4 class="train-card-title">Alstom / Bombardier Innovia APM 300R C801B (3rd Generation)</h4>
+                <ul class="train-highlights">
+                  <li>1–2 car APM · 19 cars</li>
+                  <li>Entered service Aug 2024</li>
+                  <li>Replaced C801 fleet</li>
+                </ul>
+                <div class="train-card-actions">
+                  <button class="specifications-button" type="button" data-specifications="singapore-bplrt-c801b" data-video-url="https://youtu.be/T6m0XL_vVo4" aria-controls="specifications-dialog">View Specifications</button>
+                  <a class="episode-placeholder youtube-link" href="https://youtu.be/T6m0XL_vVo4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="system-block" aria-labelledby="nel-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#9900AA;color:#fff">NE · NORTH EAST LINE</span>
+          <h3 id="nel-title">North East Line (NEL)</h3>
+          <p>21.6 km underground route, 17 stations (HarbourFront–Punggol Coast) · Operated by SBS Transit · 1,435 mm standard gauge · 1,500 V DC overhead catenary · Fully automated driverless (Alstom Urbalis 300 CBTC).</p>
+        </div>
+        <div class="rolling-stock-grid singapore-stock-grid nel-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/nel/c751a-exterior.jpg" alt="Alstom Metropolis C751A trains at a depot" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · NEL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C751A (1st Generation)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 25 trainsets</li>
+                <li>Entered service 2003</li>
+                <li>1,500 V DC overhead catenary</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-nel-c751a" data-video-url="https://youtu.be/-KvcpH7llvU" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/-KvcpH7llvU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/nel/c751c-exterior.jpg" alt="Alstom Metropolis C751C train at a depot" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · NEL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C751C (2nd Generation)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 18 trainsets</li>
+                <li>Entered service 2015</li>
+                <li>Built in Shanghai (Alstom / CSR Nanjing Puzhen)</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-nel-c751c" data-video-url="https://youtu.be/Qrz4jwW9eQY" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/Qrz4jwW9eQY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/nel/c851e.png" alt="Alstom Metropolis C851E train at a depot" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · NEL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C851E — NEL (3rd Generation)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 6 trainsets</li>
+                <li>Entered service 2023</li>
+                <li>Punggol Coast extension fleet</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-nel-c851e" data-video-url="https://youtu.be/jLipINR938I" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/jLipINR938I" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="splrt-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#748477;color:#fff">SE/SW · SENGKANG LRT</span>
+          <span class="line-badge" style="--line-color:#748477;color:#fff">PE/PW · PUNGGOL LRT</span>
+          <h3 id="splrt-title">Sengkang–Punggol LRT (SPLRT)</h3>
+          <p>Sengkang LRT: 10.7 km, 14 stations · Punggol LRT: 10.3 km, 14 stations · Operated by SBS Transit · Automated People Mover (APM) · 750 V DC third rail.</p>
+        </div>
+        <div class="rolling-stock-grid singapore-stock-grid bplrt-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="bts-carousel splrt-carousel" data-splrt-carousel aria-label="Mitsubishi Heavy Industries Crystal Mover C810 train photos">
+              <img class="bts-carousel-slide is-active" src="assets/singapore/splrt/c810-1car.jpg" alt="Single-car Sengkang Punggol LRT Mitsubishi Crystal Mover C810 unit 37" loading="lazy" decoding="async" aria-hidden="false">
+              <img class="bts-carousel-slide" src="assets/singapore/splrt/c810-2car.jpg" alt="Two coupled Sengkang Punggol LRT Mitsubishi Crystal Mover C810 units 22 and 27" loading="lazy" decoding="async" aria-hidden="true">
+              <button class="bts-carousel-arrow bts-carousel-previous" type="button" aria-label="Previous train photo">‹</button>
+              <button class="bts-carousel-arrow bts-carousel-next" type="button" aria-label="Next train photo">›</button>
+              <span class="nel-stock-photo-credit splrt-photo-credit">Photo credit: SGTrains</span>
+              <p class="bts-carousel-caption" data-splrt-caption aria-live="polite">1-Car Configuration (Single Unit #37) · Photo: SGTrains</p>
+            </div>
+            <div class="bts-carousel-dots" role="group" aria-label="Choose a C810 train photo">
+              <button type="button" aria-label="Show 1-car configuration photo" aria-pressed="true"></button>
+              <button type="button" aria-label="Show 2-car configuration photo" aria-pressed="false"></button>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · SPLRT</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Mitsubishi Heavy Industries Crystal Mover C810 (1st Gen)</h4>
+              <ul class="train-highlights">
+                <li>1–2 car APM</li>
+                <li>41 cars (C810) + 16 cars (C810A)</li>
+                <li>Entered service 2003 · 750 V DC third rail</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-splrt-c810" data-video-url="https://youtu.be/4Hpy8Ye95Gc" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/4Hpy8Ye95Gc" target="_blank" rel="noopener noreferrer">Watch Punggol LRT Video</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo">
+              <img src="assets/singapore/splrt/c810d.jpg" alt="Second-generation Mitsubishi Crystal Mover C810D train on the Sengkang Punggol LRT" loading="lazy" decoding="async">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · SPLRT</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Mitsubishi Heavy Industries Crystal Mover C810D (2nd Gen)</h4>
+              <ul class="train-highlights">
+                <li>2-car APM · 25 new 2-car trainsets (50 cars)</li>
+                <li>Enhanced LED lighting &amp; seating</li>
+                <li>Entered service 2025</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-splrt-c810d" data-video-url="https://youtu.be/fYl9C75921Q" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/fYl9C75921Q" target="_blank" rel="noopener noreferrer">Watch Sengkang LRT Video</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="system-block" aria-labelledby="circle-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#FA9E0D">CC · CIRCLE LINE</span>
+          <h3 id="circle-title">Circle Line (CCL)</h3>
+          <p>35.5 km underground orbital line, 30 operational stations (Dhoby Ghaut/Marina Bay–HarbourFront) · Operated by SMRT Trains · 1,435 mm standard gauge · 750 V DC third rail · Fully automated driverless (Alstom Urbalis 300 CBTC).</p>
+        </div>
+        <div class="rolling-stock-grid singapore-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/ccl/c830.jpeg" alt="Alstom Metropolis C830 train on Singapore's Circle Line" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · CIRCLE LINE</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C830 (1st Generation)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU · 40 trainsets (120 cars)</li>
+                <li>Entered service 2009</li>
+                <li>750 V DC third rail</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-ccl-c830" data-video-url="https://youtu.be/egGhLzR4S6M" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/egGhLzR4S6M" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/ccl/c830c.jpeg" alt="Alstom Metropolis C830C train on Singapore's Circle Line" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · CIRCLE LINE</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C830C (2nd Generation)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU · 24 trainsets (72 cars)</li>
+                <li>Entered service 2015</li>
+                <li>Built in Shanghai (Alstom / CSR Nanjing Puzhen)</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-ccl-c830c" data-video-url="https://youtu.be/gCfqPk72VnQ" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/gCfqPk72VnQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/ccl/c851e.jpeg" alt="Alstom Metropolis C851E train for Singapore's Circle Line" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · CIRCLE LINE</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Alstom Metropolis C851E — CCL (3rd Generation)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU · 23 trainsets (69 cars)</li>
+                <li>CCL6 fleet</li>
+                <li>Entered service 2026</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-ccl-c851e" aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be explored — Footage Coming Soon</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="dtl-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#005EC4">DT · DOWNTOWN LINE</span>
+          <h3 id="dtl-title">Downtown Line (DTL)</h3>
+          <p>41.9 km underground line, 34 operational stations (Bukit Panjang–Expo) · Operated by SBS Transit · 1,435 mm standard gauge · 750 V DC third rail · Fully automated driverless (Invensys/Siemens Trainguard Sirius CBTC). Upcoming extension to Sungei Bedok opening by 26 December 2026.</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/dtl/c951.jpeg" alt="Bombardier Movia C951 train on Singapore's Downtown Line" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · DTL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Bombardier Movia C951 (1st Generation)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU · 92 trainsets (276 cars, C951 / C951A)</li>
+                <li>Entered service 2013</li>
+                <li>750 V DC third rail</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-dtl-c951" data-video-url="https://youtu.be/B6d9DkHxjYk" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/B6d9DkHxjYk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="tel-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#9D5B25">TE · THOMSON–EAST COAST LINE</span>
+          <h3 id="tel-title">Thomson–East Coast Line (TEL)</h3>
+          <p>40.6 km underground line, 27 operational stations (Woodlands North–Bayshore) · Operated by SMRT Trains · 1,435 mm standard gauge · 750 V DC third rail · Fully automated driverless (Alstom Urbalis 400 CBTC). Upcoming extension to Sungei Bedok opening by 26 December 2026.</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/tel/t251.jpeg" alt="Kawasaki Heavy Industries and CRRC Qingdao Sifang T251 train on Singapore's Thomson–East Coast Line" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: Land Transport Guru</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · TEL</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Kawasaki Heavy Industries &amp; CRRC Qingdao Sifang T251 (1st Generation)</h4>
+              <ul class="train-highlights">
+                <li>4-car EMU · 91 trainsets (364 cars)</li>
+                <li>5 doors per car side</li>
+                <li>Entered service 2020</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-tel-t251" data-video-url="https://youtu.be/UulXAuLJ4wM" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/UulXAuLJ4wM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="sentosa-express-title">
+        <div class="system-heading network-system-heading singapore-network-heading">
+          <span class="line-badge" style="--line-color:#F58220">SE · SENTOSA EXPRESS</span>
+          <h3 id="sentosa-express-title">Sentosa Express</h3>
+          <p>2.1 km elevated straddle-beam monorail, 4 stations (VivoCity–Beach) · Operated by Sentosa Development Corporation · 1,500 V DC guideway · First opened 15 January 2007.</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo singapore-stock-photo nel-stock-photo">
+              <img src="assets/singapore/sentosa-express/hitachi-sentosa-express.jpeg" alt="Hitachi Small-Type Monorail train on Singapore's Sentosa Express" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: SGTrains</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SINGAPORE · SENTOSA EXPRESS</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Hitachi Small-Type Monorail (Sentosa Express)</h4>
+              <ul class="train-highlights">
+                <li>2-car straddle-beam monorail</li>
+                <li>6 trainsets (12 cars) · Built by Hitachi</li>
+                <li>Entered service 2007</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="singapore-sentosa-express" aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be explored — Footage Coming Soon</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="edition-group" data-edition-group="dubai" aria-labelledby="dubai-title">
+      <div class="edition-heading">
+        <div class="edition-heading-title-row">
+          <h2 id="dubai-title">Dubai Edition</h2>
+          <button class="system-map-button" type="button" data-system-map="dubai" aria-haspopup="dialog">View System Map</button>
+        </div>
+        <p>Four connected rail systems, from automated metro lines to the Palm Jumeirah monorail.</p>
+      </div>
+      <section class="system-block" aria-labelledby="dubai-red-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#E11D48">M1 · RED LINE</span>
+          <h3 id="dubai-red-title">Dubai Metro — Red Line</h3>
+          <p>67.1 km · 35 stations · Opened 9 September 2009 · Fully automated driverless rapid transit · Centrepoint to Expo 2020 / UAE Exchange</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/dubai/red-line-kinki-sharyo.jpg" alt="Kinki Sharyo Series 5000 Dubai Metro train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>DUBAI · RED LINE</span><span>SERIES 5000</span></div>
+              <h4 class="train-card-title">Kinki Sharyo EMU (Series 5000)</h4>
+              <ul class="train-highlights">
+                <li>5-car formation (DM1-TW-M-T-DM2)</li>
+                <li>Built by Kinki Sharyo (Japan)</li>
+                <li>Entered service: 2009</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="dubai-red-kinki" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/Ea1NMShaLqg?is=q9b06eB_nCqJp56C" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="dubai-green-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#16A34A">M2 · GREEN LINE</span>
+          <h3 id="dubai-green-title">Dubai Metro — Green Line</h3>
+          <p>22.5 km · 20 stations · Opened 9 September 2011 · e&amp; to Creek through Deira and Bur Dubai</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/dubai/green-line-metro.jpg" alt="Alstom Metropolis Series 5100 Dubai Metro train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>DUBAI · GREEN LINE</span><span>SERIES 5100</span></div>
+              <h4 class="train-card-title">Alstom Metropolis EMU (Series 5100)</h4>
+              <ul class="train-highlights">
+                <li>5-car driverless EMU</li>
+                <li>Built by Alstom (Katowice, Poland)</li>
+                <li>Entered service in 2020</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="dubai-green-alstom" data-video-url="https://youtu.be/cM0XFwkwZTk" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/cM0XFwkwZTk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="dubai-tram-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#EA580C">T1 · DUBAI TRAM</span>
+          <h3 id="dubai-tram-title">Dubai Tram</h3>
+          <p>10.6 km · 11 stations · Jumeirah Beach Residence to Al Sufouh · Opened 11 November 2014 · World's first surface tramway with platform screen doors and catenary-free ground power</p>
+        </div>
+        <div class="rolling-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/dubai/dubai-tram-citadis.jpg" alt="Alstom Citadis 402 Dubai Tram">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>DUBAI · TRAM T1</span><span>CITADIS 402</span></div>
+              <h4 class="train-card-title">Alstom Citadis 402</h4>
+              <ul class="train-highlights">
+                <li>7-module articulated tram (44 m)</li>
+                <li>Built by Alstom</li>
+                <li>Entered service: 2014</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="dubai-tram-citadis" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/fZKekUCrN9I?is=3bOK-m2jndzKgkRN" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="dubai-monorail-title">
+        <div class="system-heading">
+          <span class="line-badge" style="--line-color:#0284C7">PALM JUMEIRAH MONORAIL</span>
+          <h3 id="dubai-monorail-title">Palm Jumeirah Monorail</h3>
+          <p>5.45 km elevated straddle-beam route · 4 stations · Palm Gateway to Atlantis Aquaventure · Opened 30 April 2009 · First monorail in the Middle East</p>
+        </div>
+        <div class="rolling-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/dubai/palm-jumeirah-monorail.jpg" alt="Hitachi Palm Jumeirah straddle-beam monorail train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>DUBAI · PALM JUMEIRAH</span><span>MONORAIL EMU</span></div>
+              <h4 class="train-card-title">Hitachi Straddle-Beam Monorail EMU</h4>
+              <ul class="train-highlights">
+                <li>3-car driverless straddle-beam trainset</li>
+                <li>Built by Hitachi Monorail</li>
+                <li>Entered service: 2009</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="dubai-palm-monorail" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/mC0QXuDiVh8?is=kbrMk0R4GKhm1e7N" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section class="edition-group" data-edition-group="bangkok" aria-labelledby="bangkok-title">
+      <div class="edition-heading">
+        <div class="edition-heading-title-row">
+          <h2 id="bangkok-title">Bangkok Edition</h2>
+          <button class="system-map-button" type="button" data-system-map="bangkok" aria-haspopup="dialog">View System Map</button>
+        </div>
+        <p>Profiles from Bangkok's urban rail networks.</p>
+      </div>
+      <section class="system-block" aria-labelledby="bts-title">
+        <div class="system-heading bts-system-heading">
+          <span class="line-badge" style="--line-color:#65A30D">BTS SKYTRAIN</span>
+          <h3 id="bts-title">Bangkok Mass Transit System (BTS) — Sukhumvit &amp; Silom Lines</h3>
+          <p>70.05 km network · 1,435 mm standard gauge · 750 V DC third rail · 80 km/h top speed</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card bts-fleet-card">
+            <div class="bts-carousel" data-carousel aria-label="BTS Skytrain rolling stock photos">
+              <img class="bts-carousel-slide is-active" src="assets/bangkok/bts-emu-a2.jpg" alt="BTS Siemens–Bozankaya EMU-A2 train at a Bangkok station" aria-hidden="false">
+              <img class="bts-carousel-slide" src="assets/bangkok/bts-emu-b3.jpg" alt="BTS CRRC Changchun EMU-B3 train on an elevated line" aria-hidden="true">
+              <img class="bts-carousel-slide" src="assets/bangkok/bts-emu-a1.jpg" alt="BTS Siemens Modular Metro EMU-A1 train at a platform" aria-hidden="true">
+              <img class="bts-carousel-slide" src="assets/bangkok/bts-emu-b1-b2.jpg" alt="BTS CNR Changchun EMU-B1 or B2 train at a station" aria-hidden="true">
+              <button class="bts-carousel-arrow bts-carousel-previous" type="button" aria-label="Previous train photo">‹</button>
+              <button class="bts-carousel-arrow bts-carousel-next" type="button" aria-label="Next train photo">›</button>
+              <p class="bts-carousel-caption" data-carousel-caption aria-live="polite">Siemens–Bozankaya EMU-A2 — 22 sets, entered service 2018</p>
+            </div>
+            <div class="bts-carousel-dots" role="group" aria-label="Choose a train photo">
+              <button type="button" aria-label="Show Siemens–Bozankaya EMU-A2 photo" aria-pressed="true"></button>
+              <button type="button" aria-label="Show CRRC Changchun EMU-B3 photo" aria-pressed="false"></button>
+              <button type="button" aria-label="Show Siemens Modular Metro EMU-A1 photo" aria-pressed="false"></button>
+              <button type="button" aria-label="Show CNR Changchun EMU-B1 / B2 photo" aria-pressed="false"></button>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>BANGKOK · SUKHUMVIT &amp; SILOM</span><span>98 TRAINSETS</span></div>
+              <h4 class="train-card-title">BTS Skytrain Rolling Stock Fleet</h4>
+              <ul class="train-highlights">
+                <li>4 distinct train models operating across Sukhumvit &amp; Silom Lines</li>
+                <li>4-car configurations with 750 V DC third rail power</li>
+                <li>Fleet total: 98 trains (392 cars) built by Siemens, Bozankaya, and Changchun (CNR/CRRC)</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="bangkok-fleet" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/OHiyPYhyppg" target="_blank" rel="noopener noreferrer" data-bts-video-link>Watch Siemens–Bozankaya (EMU-A2) on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/bts-gold-line.jpg" alt="BTS Gold Line Innovia APM 300 automated people mover">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge" style="--line-color:#CA8A04">GL · GOLD LINE</span><span>INNOVIA APM 300</span></div>
+              <h4 class="train-card-title">BTS Gold Line — Innovia APM 300</h4>
+              <ul class="train-highlights">
+                <li>Automated People Mover (AGT)</li>
+                <li>1.8 km, 3 stations (Krung Thon Buri–Khlong San)</li>
+                <li>Operated by BTSC</li>
+                <li>Opened Dec 2020</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="bts-gold-line" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/SfKfypmBeKc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="mrt-title">
+        <div class="system-heading mrt-system-heading">
+          <span class="line-badge mrt-network-badge" style="--line-color:#1D4ED8">MRT BANGKOK</span>
+          <h3 id="mrt-title">Metropolitan Rapid Transit (MRT) — Blue, Purple, Yellow &amp; Pink Lines</h3>
+          <p>133 km operational network · Operated by BEM (Blue &amp; Purple) and EBM/NBM (Yellow &amp; Pink) · Heavy rail &amp; driverless monorail.</p>
+        </div>
+        <div class="rolling-stock-grid mrt-stock-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/mrt-blue-emu-ibl.jpg" alt="MRT Blue Line Siemens Modular Metro EMU-IBL first-generation train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge mrt-line-badge" style="--line-color:#1E40AF">BL · BLUE LINE</span><span>EMU-IBL · 1ST GEN</span></div>
+              <h4 class="train-card-title">MRT Blue Line — Siemens Modular Metro (EMU-IBL, 1st Gen)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU</li>
+                <li>19 trainsets (1st generation)</li>
+                <li>Built by Siemens</li>
+                <li>750 V DC third rail</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="mrt-blue-ibl" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/bwrYyfFXqrw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/mrt-blue-emu-ble.jpg" alt="MRT Blue Line Siemens Modular Metro EMU-BLE second-generation train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge mrt-line-badge" style="--line-color:#1E40AF">BL · BLUE LINE</span><span>EMU-BLE · 2ND GEN</span></div>
+              <h4 class="train-card-title">MRT Blue Line — Siemens Modular Metro (EMU-BLE, 2nd Gen)</h4>
+              <ul class="train-highlights">
+                <li>3-car EMU</li>
+                <li>35 trainsets (2nd generation)</li>
+                <li>Built by Siemens</li>
+                <li>Quasi-loop line via Tha Phra</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="mrt-blue-ble" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/pBjQS8wWV1s" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/mrt-purple-j-trec.jpg" alt="MRT Purple Line J-TREC Sustina S24-EMU train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge mrt-line-badge" style="--line-color:#7E22CE">PP · PURPLE LINE</span><span>S24-EMU</span></div>
+              <h4 class="train-card-title">MRT Purple Line — J-TREC Sustina (S24-EMU)</h4>
+              <ul class="train-highlights">
+                <li>3-car stainless steel EMU</li>
+                <li>21 trainsets</li>
+                <li>Built by J-TREC (Japan)</li>
+                <li>Entered service 2016</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="mrt-purple-jtrec" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/hIZQZxtMzeY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/mrt-yellow-monorail.jpg" alt="MRT Yellow Line Alstom Innovia Monorail 300 train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge mrt-line-badge mrt-yellow-badge" style="--line-color:#EAB308">YL · YELLOW LINE</span><span>INNOVIA MONORAIL 300</span></div>
+              <h4 class="train-card-title">MRT Yellow Line — Alstom Innovia Monorail 300</h4>
+              <ul class="train-highlights">
+                <li>4-car straddle-beam monorail</li>
+                <li>28 trainsets</li>
+                <li>Driverless GoA 4</li>
+                <li>Opened 2023</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="mrt-yellow" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/Dw6SVJWRnEo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/mrt-pink-monorail.jpg" alt="MRT Pink Line Alstom Innovia Monorail 300 train">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span class="line-badge mrt-line-badge mrt-pink-badge" style="--line-color:#EC4899">PK · PINK LINE</span><span>INNOVIA MONORAIL 300</span></div>
+              <h4 class="train-card-title">MRT Pink Line — Alstom Innovia Monorail 300</h4>
+              <ul class="train-highlights">
+                <li>4-car straddle-beam monorail</li>
+                <li>42 trainsets</li>
+                <li>Driverless GoA 4</li>
+                <li>Opened 2023</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="mrt-pink" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/_dzOFoeCP2E" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="srt-red-title">
+        <div class="system-heading network-system-heading">
+          <span class="line-badge network-badge-light" style="--line-color:#DC2626">SRT RED LINES</span>
+          <h3 id="srt-red-title">SRT Red Lines — Dark Red &amp; Light Red Commuter Rail</h3>
+          <p>41.26 km operational network · Operated by SRT Electrified Train Co., Ltd. · 1,000 mm metre gauge · 25 kV AC overhead catenary</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/srt-red-line.jpg" alt="SRT Red Lines Hitachi AT100 commuter EMU at a station">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>SRT · DARK RED &amp; LIGHT RED LINES</span><span>HITACHI AT100</span></div>
+              <h4 class="train-card-title">Hitachi AT100 EMU (1000 &amp; 2000 Series)</h4>
+              <ul class="train-highlights">
+                <li>25 EMUs (ten 4-car &amp; fifteen 6-car sets)</li>
+                <li>Built by Hitachi Rail</li>
+                <li>1,000 mm metre gauge</li>
+                <li>Opened Aug 2021</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="srt-red-lines" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/7lv2A_wiKUY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="system-block" aria-labelledby="arl-title">
+        <div class="system-heading network-system-heading">
+          <span class="line-badge network-badge-light" style="--line-color:#991B1B">ARL · AIRPORT LINK</span>
+          <h3 id="arl-title">Airport Rail Link (ARL) — Suvarnabhumi Airport Link</h3>
+          <p>28.6 km elevated route · 8 stations (Phaya Thai–Suvarnabhumi) · Operated by Asia Era One under SRT concession</p>
+        </div>
+        <div class="rolling-stock-grid dubai-single-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo">
+              <img src="assets/bangkok/airport-rail-link.jpg" alt="Bangkok Airport Rail Link Siemens Desiro train at a station">
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>ARL · AIRPORT RAIL LINK</span><span>SIEMENS DESIRO</span></div>
+              <h4 class="train-card-title">Siemens Desiro (Modified Class 360/3)</h4>
+              <ul class="train-highlights">
+                <li>Built by Siemens Mobility (Germany)</li>
+                <li>1,435 mm standard gauge</li>
+                <li>25 kV AC overhead catenary</li>
+                <li>Opened Aug 2010</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="airport-rail-link" aria-controls="specifications-dialog">View Specifications</button>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/xha6OJsGPfQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section class="edition-group" data-edition-group="malaysia" aria-labelledby="malaysia-title">
+      <div class="edition-heading">
+        <div class="edition-heading-title-row">
+          <h2 id="malaysia-title">Klang Valley Integrated Transit System (Kuala Lumpur) <span class="line-badge malaysia-network-badge" style="--line-color:#0284C7">KLANG VALLEY · MALAYSIA</span></h2>
+          <button class="system-map-button" type="button" data-system-map="malaysia" aria-haspopup="dialog">View System Map</button>
+        </div>
+        <p>Lines 1–12 in ascending order · KTM Komuter, Rapid KL (LRT, MRT, Monorail, BRT), and Express Rail Link (ERL).</p>
+      </div>
+      <div class="rolling-stock-grid malaysia-stock-grid">
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/ktm-class-92.jpg" alt="KTM Komuter Class 92 train at a station" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#1E3A8A;color:#fff">1 · 2 · KTM KOMUTER</span><span>KTMB · COMMUTER</span></div>
+            <h4 class="train-card-title">KTM Class 92 (CRRC Zhuzhou SCS)</h4>
+            <ul class="train-highlights">
+              <li>6-car EMU · 37 trainsets</li>
+              <li>1,000 mm metre gauge</li>
+              <li>25 kV AC overhead catenary</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-ktm-class-92" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/rbWoIRXzFuo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/lrt-amy.jpg" alt="Rapid KL CRRC Zhuzhou AMY LRV on an elevated line" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:linear-gradient(100deg,#EA580C 0 49.5%,#800000 50%);color:#fff">3 · 4 · AMPANG / SRI PETALING</span><span>RAPID KL · LRT</span></div>
+            <h4 class="train-card-title">CRRC Zhuzhou LRV 'AMY'</h4>
+            <ul class="train-highlights">
+              <li>6-car high-floor LRV · 50 trainsets shared</li>
+              <li>750 V DC third rail</li>
+              <li>Rapid KL</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-lrt-amy" aria-controls="specifications-dialog">View Specifications</button>
+              <div class="malaysia-video-links">
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/CQoJVzNHm9Q" target="_blank" rel="noopener noreferrer">Ampang Line · YouTube</a>
+                <a class="episode-placeholder youtube-link" href="https://youtu.be/YNssUvmQuQg" target="_blank" rel="noopener noreferrer">Sri Petaling Line · YouTube</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/lrt-innovia-metro-300.jpg" alt="Bombardier Innovia Metro 300 train on the Kelana Jaya Line" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#E11D48;color:#fff">5 · KELANA JAYA LINE</span><span>RAPID KL · LRT</span></div>
+            <h4 class="train-card-title">Bombardier Innovia Metro 300</h4>
+            <ul class="train-highlights">
+              <li>4-car linear induction EMU</li>
+              <li>Driverless GoA 4 · 750 V DC third rail</li>
+              <li>Rapid KL</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-lrt-innovia-300" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/fnkyII3W9ZY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/erl-desiro-et425m.jpg" alt="Express Rail Link Siemens Desiro ET 425 M train" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:linear-gradient(100deg,#6D28D9 0 49.5%,#0D9488 50%);color:#fff">6 · 7 · ERL</span><span>1ST GENERATION</span></div>
+            <h4 class="train-card-title">Siemens Desiro ET 425 M</h4>
+            <ul class="train-highlights">
+              <li>4-car EMU · 12 trainsets total (8 Ekspres, 4 Transit)</li>
+              <li>160 km/h · 25 kV AC</li>
+              <li>KLIA Ekspres and KLIA Transit</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-erl-desiro-et425m" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/J2p6JXhdfgA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/erl-equator.jpg" alt="CRRC Changchun Equator EMU operated by Express Rail Link" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:linear-gradient(100deg,#6D28D9 0 49.5%,#0D9488 50%);color:#fff">6 · 7 · ERL</span><span>2ND GENERATION</span></div>
+            <h4 class="train-card-title">CRRC Changchun Equator EMU</h4>
+            <ul class="train-highlights">
+              <li>4-car EMU · 2nd-generation airport express fleet</li>
+              <li>160 km/h · 25 kV AC</li>
+              <li>KLIA Ekspres and KLIA Transit</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-erl-equator" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/aDN1esFReD0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/kl-monorail-scomi-sutra.jpg" alt="Scomi SUTRA KL Monorail train approaching a station" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#65A30D">8 · KL MONORAIL</span><span>RAPID KL</span></div>
+            <h4 class="train-card-title">Scomi SUTRA (4-Car Monorail)</h4>
+            <ul class="train-highlights">
+              <li>4-car straddle-beam monorail · 9 trainsets</li>
+              <li>750 V DC</li>
+              <li>Rapid KL</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-kl-monorail-scomi" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/LFFmemrnhzg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/mrt-siemens-inspiro.jpg" alt="Siemens Inspiro train on Kuala Lumpur's MRT Kajang Line" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#15803D;color:#fff">9 · KAJANG LINE</span><span>RAPID KL · MRT</span></div>
+            <h4 class="train-card-title">Siemens Inspiro ‘The Guiding Light’</h4>
+            <ul class="train-highlights">
+              <li>4-car driverless EMU · 58 trainsets</li>
+              <li>750 V DC third rail</li>
+              <li>Rapid KL</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-mrt-kajang-inspiro" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/ibO5FjAFA6I" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="malaysia-coming-soon" role="img" aria-label="To Be Explored — Footage Coming Soon">
+            <span>To Be Explored — Footage Coming Soon</span>
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#0EA5E9;color:#fff">11 · SHAH ALAM LINE</span><span class="malaysia-status-pill">NOT EXPLORED YET</span></div>
+            <h4 class="train-card-title">CRRC Zhuzhou LRV ‘Pingu’</h4>
+            <ul class="train-highlights">
+              <li>3-car LRV · 22 trainsets</li>
+              <li>Opened Phase 1: 29 June 2026 (Bandar Utama–Johan Setia)</li>
+              <li>Not Explored Yet</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-lrt3-pingu" aria-controls="specifications-dialog">View Specifications</button>
+              <span class="episode-placeholder">Footage coming soon</span>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/mrt-hyundai-rotem.jpg" alt="Hyundai Rotem EMU on Kuala Lumpur's MRT Putrajaya Line" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#EAB308">12 · PUTRAJAYA LINE</span><span>RAPID KL · MRT</span></div>
+            <h4 class="train-card-title">Hyundai Rotem EMU</h4>
+            <ul class="train-highlights">
+              <li>4-car driverless EMU · 750 V DC third rail</li>
+              <li>Opened 2022–2023</li>
+              <li>Rapid KL</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-mrt-putrajaya" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/D4H8uRQg7ug" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="rolling-stock-card">
+          <div class="dubai-photo malaysia-photo">
+            <img src="assets/malaysia/brt-sunway-byd-k9.jpg" alt="BYD K9 electric bus at the Sunway BRT USJ 7 station" loading="lazy" decoding="async">
+          </div>
+          <div class="train-card-copy">
+            <div class="train-card-meta"><span class="line-badge" style="--line-color:#166534;color:#fff">B1 · BRT SUNWAY LINE</span><span>RAPID BUS · RAPID KL</span></div>
+            <h4 class="train-card-title">BYD K9 Electric Bus (Dedicated Guideway)</h4>
+            <ul class="train-highlights">
+              <li>Elevated electric Bus Rapid Transit</li>
+              <li>Rapid Bus (Rapid KL)</li>
+              <li>Sunway-Setia Jaya–USJ 7</li>
+            </ul>
+            <div class="train-card-actions">
+              <button class="specifications-button" type="button" data-specifications="malaysia-brt-sunway" aria-controls="specifications-dialog">View Specifications</button>
+              <a class="episode-placeholder youtube-link" href="https://youtu.be/5x5_40mx60c" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <section class="system-block" aria-labelledby="malaysia-ets-title">
+        <div class="system-heading network-system-heading">
+          <span class="line-badge network-badge-light" style="--line-color:#003F87">ETS · KTM ETS</span>
+          <h3 id="malaysia-ets-title">KTM ETS (Electric Train Service)</h3>
+          <p>Padang Besar–Butterworth–Ipoh–KL Sentral–Gemas–JB Sentral · 44 stations (as of June 2026) · Operated by KTMB · 1,000 mm metre gauge · 25 kV 50 Hz AC overhead catenary · 140 km/h service speed.</p>
+        </div>
+        <div class="rolling-stock-grid malaysia-stock-grid malaysia-ets-grid">
+          <article class="rolling-stock-card">
+            <div class="dubai-photo malaysia-photo">
+              <img src="assets/malaysia/ets/class-91.jpg" alt="Hyundai Rotem Class 91 KTM ETS train" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: Wikimedia Commons</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>KTM ETS · ETS1</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">Hyundai Rotem Class 91 (1st Generation — ETS1)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 5 trainsets (ETS101–ETS105)</li>
+                <li>Entered service Aug 2010</li>
+                <li>Standard Class only (2+2)</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="malaysia-ets-class-91" aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be filmed / explored</span>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo malaysia-photo">
+              <img src="assets/malaysia/ets/class-93.jpg" alt="CRRC Zhuzhou Class 93 KTM ETS train" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: Wikimedia Commons</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>KTM ETS · ETS1 / ETS2</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">CRRC Zhuzhou Class 93 (Class 93/1 &amp; 93/2 — ETS1 / ETS2)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 19 trainsets (10 × 93/1 + 9 × 93/2)</li>
+                <li>93/2 introduced Business Class (2019)</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="malaysia-ets-class-93" aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be filmed / explored</span>
+              </div>
+            </div>
+          </article>
+          <article class="rolling-stock-card">
+            <div class="dubai-photo malaysia-photo">
+              <img src="assets/malaysia/ets/class-94.jpg" alt="CRRC Zhuzhou Class 94 KTM ETS train" loading="lazy" decoding="async">
+              <span class="nel-stock-photo-credit">Photo: Wikimedia Commons</span>
+            </div>
+            <div class="train-card-copy">
+              <div class="train-card-meta"><span>KTM ETS · ETS3</span><span class="singapore-status-pill singapore-status-active">IN SERVICE</span></div>
+              <h4 class="train-card-title">CRRC Zhuzhou Class 94 (3rd Generation — ETS3)</h4>
+              <ul class="train-highlights">
+                <li>6-car EMU · 10 trainsets (ETS301–ETS310)</li>
+                <li>312 seats (276 Standard + 36 Business)</li>
+                <li>Entered service Aug 2025</li>
+              </ul>
+              <div class="train-card-actions">
+                <button class="specifications-button" type="button" data-specifications="malaysia-ets-class-94" aria-controls="specifications-dialog">View Specifications</button>
+                <span class="episode-placeholder singapore-video-coming-soon" aria-disabled="true">To be filmed / explored</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="edition-group" data-edition-group="minecraft" aria-labelledby="minecraft-title">
+      <header class="minecraft-edition-hero">
+        <div class="minecraft-edition-hero-copy">
+          <span class="minecraft-edition-badge">MINECRAFT · TRANSIT WORLDS</span>
+          <h2 id="minecraft-title">Minecraft Edition</h2>
+          <p>A chronological archive of my custom railway and metro worlds — from vanilla builds to modded MTR networks (Fabric 1.20.1).</p>
+          <button class="system-map-button minecraft-world-map-button" type="button" data-system-map="minecraft" aria-haspopup="dialog">View World Maps</button>
+        </div>
+      </header>
+      <div class="minecraft-world-grid">
+        <article class="minecraft-world-card">
+          <div class="minecraft-world-image">
+            <img src="assets/minecraft/torisuka-world.jpg" alt="Torisuka World vanilla Minecraft railway build" loading="lazy" decoding="async">
+            <span class="minecraft-generation-badge">1ST GEN · NO RAIL MODS</span>
+          </div>
+          <div class="minecraft-world-copy">
+            <h3 class="minecraft-world-title">Torisuka World (1st Generation — Vanilla)</h3>
+            <ul class="minecraft-world-highlights">
+              <li>Pure vanilla Minecraft build</li>
+              <li>Cable-stayed bridge &amp; viaduct network</li>
+              <li>Cherry blossom &amp; mountain terrain</li>
+            </ul>
+            <button class="specifications-button minecraft-details-button" type="button" data-minecraft-details="torisuka-world" aria-controls="specifications-dialog">View Details</button>
+          </div>
+        </article>
+        <article class="minecraft-world-card">
+          <div class="minecraft-world-image">
+            <img src="assets/minecraft/mtr-arabian-world.jpg" alt="Desert-themed elevated station in MTR Arabian World" loading="lazy" decoding="async">
+            <span class="minecraft-generation-badge">2ND GEN · MTR MOD</span>
+          </div>
+          <div class="minecraft-world-copy">
+            <h3 class="minecraft-world-title">MTR Arabian World (2nd Generation)</h3>
+            <ul class="minecraft-world-highlights">
+              <li>Desert-themed elevated station</li>
+              <li>Platform screen doors &amp; roundel signage</li>
+              <li>Village &amp; sandstone surroundings</li>
+            </ul>
+            <button class="specifications-button minecraft-details-button" type="button" data-minecraft-details="mtr-arabian-world" aria-controls="specifications-dialog">View Details</button>
+          </div>
+        </article>
+        <article class="minecraft-world-card">
+          <div class="minecraft-world-image">
+            <img src="assets/minecraft/mtr-astra.jpg" alt="Multi-level glass-canopy station in MTR Astra" loading="lazy" decoding="async">
+            <span class="minecraft-generation-badge">3RD GEN · MTR MOD</span>
+          </div>
+          <div class="minecraft-world-copy">
+            <h3 class="minecraft-world-title">MTR Astra (3rd Generation)</h3>
+            <ul class="minecraft-world-highlights">
+              <li>Multi-level arched glass station</li>
+              <li>Yellow structural banding</li>
+              <li>Elevated guideway into savanna hills</li>
+            </ul>
+            <button class="specifications-button minecraft-details-button" type="button" data-minecraft-details="mtr-astra" aria-controls="specifications-dialog">View Details</button>
+          </div>
+        </article>
+        <article class="minecraft-world-card">
+          <div class="minecraft-world-image">
+            <img src="assets/minecraft/mtr-vera.jpg" alt="Curved coastal viaduct in MTR Vera" loading="lazy" decoding="async">
+            <span class="minecraft-generation-badge">LATEST · MTR MOD</span>
+          </div>
+          <div class="minecraft-world-copy">
+            <h3 class="minecraft-world-title">MTR Vera (Latest Generation)</h3>
+            <ul class="minecraft-world-highlights">
+              <li>Curved coastal viaduct with catenary/overhead details</li>
+              <li>Dramatic mountain cliffside corridor</li>
+              <li>Latest active build</li>
+            </ul>
+            <button class="specifications-button minecraft-details-button" type="button" data-minecraft-details="mtr-vera" aria-controls="specifications-dialog">View Details</button>
+          </div>
+        </article>
+      </div>
+      <section class="torisuka-poi-section" aria-labelledby="torisuka-poi-title">
+        <div class="torisuka-poi-heading">
+          <h3 id="torisuka-poi-title">Torisuka World — POIs &amp; Landmarks</h3>
+          <p>Notable stations, bridges, viaducts, caverns, and towns built across the first-generation vanilla Torisuka World railway network.</p>
+        </div>
+        <div class="torisuka-poi-filters" role="group" aria-label="Filter Torisuka World points of interest">
+          <button class="torisuka-poi-filter" type="button" data-torisuka-poi-filter="all" aria-pressed="true">All (21)</button>
+          <button class="torisuka-poi-filter" type="button" data-torisuka-poi-filter="stations-towns" aria-pressed="false">Stations &amp; Towns</button>
+          <button class="torisuka-poi-filter" type="button" data-torisuka-poi-filter="bridges-viaducts" aria-pressed="false">Bridges &amp; Viaducts</button>
+          <button class="torisuka-poi-filter" type="button" data-torisuka-poi-filter="tunnels-caverns" aria-pressed="false">Tunnels &amp; Caverns</button>
+        </div>
+        <div class="torisuka-poi-grid" id="torisuka-poi-grid"></div>
+      </section>
+      <section class="minecraft-builds-section" aria-labelledby="minecraft-builds-title">
+        <div class="minecraft-builds-heading">
+          <h3 id="minecraft-builds-title">Structure Builds &amp; Templates</h3>
+          <p>Modular Minecraft Structure Block templates built on my mushroom island testing ground for rapid station and depot deployment.</p>
+        </div>
+        <div class="minecraft-build-filters" role="group" aria-label="Filter structure builds">
+          <button class="minecraft-build-filter" type="button" data-minecraft-build-filter="all" aria-pressed="true">All (13)</button>
+          <button class="minecraft-build-filter" type="button" data-minecraft-build-filter="elevated-stations" aria-pressed="false">Elevated Stations</button>
+          <button class="minecraft-build-filter" type="button" data-minecraft-build-filter="tram-depot" aria-pressed="false">Tram &amp; Depot</button>
+          <button class="minecraft-build-filter" type="button" data-minecraft-build-filter="underground-stations" aria-pressed="false">Underground Stations</button>
+        </div>
+        <div class="minecraft-build-grid" id="minecraft-build-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="system-map-dialog" id="system-map-dialog" aria-labelledby="system-map-title">
+    <div class="system-map-content">
+      <div class="system-map-topline">
+        <span>TRANSIT NETWORK / SYSTEM MAP</span>
+        <button class="system-map-close" type="button" aria-label="Close system map">×</button>
+      </div>
+      <h2 id="system-map-title"></h2>
+      <div class="system-map-tabs" id="system-map-tabs" role="tablist" aria-label="System map collections" hidden></div>
+      <div class="system-map-visual" id="system-map-visual">
+        <img class="system-map-image" id="system-map-image" alt="" hidden>
+        <div class="system-map-pan-viewport" id="system-map-pan-viewport" role="region" aria-label="Interactive MTR Astra map viewport" hidden>
+          <object class="system-map-pan-map" id="system-map-pan-map" type="image/svg+xml" aria-label="Interactive MTR Astra rail map"></object>
+          <div class="system-map-pan-toolbar" id="system-map-pan-toolbar" role="group" aria-label="Map zoom controls" hidden>
+            <button type="button" data-map-action="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" data-map-action="zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" data-map-action="reset" aria-label="Reset map view">⌂</button>
+            <output class="system-map-zoom-level" id="system-map-zoom-level" aria-live="polite">1.0×</output>
+          </div>
+        </div>
+        <p class="system-map-fallback" id="system-map-fallback" role="status" hidden></p>
+      </div>
+      <a class="system-map-full-resolution" id="system-map-full-resolution" href="" target="_blank" rel="noopener noreferrer" hidden>Open Full Resolution</a>
+    </div>
+  </dialog>
+
+  <dialog class="specifications-dialog" id="specifications-dialog" aria-labelledby="specifications-title">
+    <div class="specifications-content">
+      <div class="specifications-topline">
+        <span>ROLLING STOCK / SPECIFICATIONS</span>
+        <button class="specifications-close" type="button" aria-label="Close specifications">×</button>
+      </div>
+      <h2 id="specifications-title"></h2>
+      <dl class="specifications-list" id="specifications-list"></dl>
+      <section class="specifications-detail" id="specifications-detail" hidden></section>
+    </div>
+  </dialog>
+
+  <dialog class="minecraft-build-lightbox" id="minecraft-build-lightbox" aria-labelledby="minecraft-build-lightbox-title">
+    <div class="minecraft-build-lightbox-content">
+      <div class="minecraft-build-lightbox-topline">
+        <span class="minecraft-build-lightbox-category"></span>
+        <button class="minecraft-build-lightbox-close" type="button" aria-label="Close Minecraft image">×</button>
+      </div>
+      <div class="minecraft-build-lightbox-meta">
+        <h2 id="minecraft-build-lightbox-title"></h2>
+        <code class="minecraft-build-lightbox-id"></code>
+      </div>
+      <p class="minecraft-build-lightbox-description" id="minecraft-build-lightbox-description" hidden></p>
+      <p class="minecraft-build-lightbox-caption" id="minecraft-build-lightbox-caption" hidden></p>
+      <img class="minecraft-build-lightbox-image" alt="">
+    </div>
+  </dialog>
+
+  <footer>
+    <a class="footer-brand" href="index.html">LEE JUN TERRY <span>/ PORTFOLIO</span></a>
+    <p>TRANSPORT851 <i>+</i> ROLLING STOCK</p>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
