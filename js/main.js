@@ -92,22 +92,25 @@ const taiwanSystemsData = [
     en: 'https://en.wikipedia.org/wiki/Taipei_Metro',
     zh: 'https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B',
     lines: [
-      { code: 'BR', name: 'Wenhu Line', zh: '文湖線', termini: 'Taipei Zoo — Nangang Exhibition Center', terminiZh: '動物園 — 南港展覽館', color: '#9b7a4d', summary: 'Driverless, rubber-tyred medium-capacity metro.', summaryZh: '無人駕駛膠輪中運量捷運。' },
-      { code: 'R', name: 'Tamsui–Xinyi Line', zh: '淡水信義線', termini: 'Tamsui — Xiangshan', terminiZh: '淡水 — 象山', color: '#e53935', summary: 'North–south heavy-capacity line through central Taipei.', summaryZh: '貫穿臺北市中心的南北向高運量路線。' },
-      { code: 'G', name: 'Songshan–Xindian Line', zh: '松山新店線', termini: 'Songshan — Xindian', terminiZh: '松山 — 新店', color: '#008b72', summary: 'East–west urban line linking Songshan with Xindian.', summaryZh: '連結松山與新店的東西向市區路線。' },
-      { code: 'O', name: 'Zhonghe–Xinlu Line', zh: '中和新蘆線', termini: 'Luzhou / Huilong — Nanshijiao', terminiZh: '蘆洲／迴龍 — 南勢角', color: '#f39b22', summary: 'Branching line serving Sanchong, Luzhou, Xinzhuang and Zhonghe.', summaryZh: '分支路線，服務三重、蘆洲、新莊與中和。' },
-      { code: 'BL', name: 'Bannan Line', zh: '板南線', termini: 'Dingpu — Nangang Exhibition Center', terminiZh: '頂埔 — 南港展覽館', color: '#0877bd', summary: 'High-demand west–east corridor across the metropolitan area.', summaryZh: '橫跨都會區、運量高的東西向走廊。' },
-      { code: 'Y', name: 'Circular Line', zh: '環狀線', termini: 'New Taipei Industrial Park — Dapinglin', terminiZh: '新北產業園區 — 大坪林', color: '#e6c528', summary: 'Automated cross-town line connecting several metro corridors.', summaryZh: '無人駕駛橫向路線，串聯多條捷運走廊。' }
+      { code: 'BR', name: 'Wenhu Line', zh: '文湖線', termini: 'Taipei Zoo — Taipei Nangang Exhibition Center', terminiZh: '動物園 — 南港展覽館', color: '#c48c31', colorName: 'Brown / 棕色', en: 'https://en.wikipedia.org/wiki/Wenhu_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%96%87%E6%B9%96%E7%B7%9A', summary: 'Automated, rubber-tyred medium-capacity metro line.', summaryZh: '無人駕駛膠輪中運量捷運。' },
+      { code: 'R', name: 'Tamsui–Xinyi Line', zh: '淡水信義線', termini: 'Tamsui — Guangci/Fengtian Temple', terminiZh: '淡水 — 廣慈／奉天宮', color: '#e3002c', colorName: 'Red / 紅色', en: 'https://en.wikipedia.org/wiki/Tamsui%E2%80%93Xinyi_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A', summary: 'North–south heavy-capacity line through central Taipei.', summaryZh: '貫穿臺北市中心的南北向高運量路線。' },
+      { code: 'R22A', name: 'Xinbeitou Branch Line', zh: '新北投支線', termini: 'Beitou — Xinbeitou', terminiZh: '北投 — 新北投', color: '#fd92a3', colorName: 'Pink branch color / 粉紅色支線色', en: 'https://en.wikipedia.org/wiki/Xinbeitou_Branch_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E6%8A%95%E6%94%AF%E7%B7%9A', summary: 'Short branch of the Tamsui–Xinyi Line.', summaryZh: '淡水信義線的短程支線。' },
+      { code: 'G', name: 'Songshan–Xindian Line', zh: '松山新店線', termini: 'Songshan — Xindian', terminiZh: '松山 — 新店', color: '#008659', colorName: 'Green / 綠色', en: 'https://en.wikipedia.org/wiki/Songshan%E2%80%93Xindian_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E6%96%B0%E5%BA%97%E7%B7%9A', summary: 'East–west urban line linking Songshan with Xindian.', summaryZh: '連結松山與新店的東西向市區路線。' },
+      { code: 'G03A', name: 'Xiaobitan Branch Line', zh: '小碧潭支線', termini: 'Qizhang — Xiaobitan', terminiZh: '七張 — 小碧潭', color: '#cfdb00', colorName: 'Light green branch color / 淺綠色支線色', en: 'https://en.wikipedia.org/wiki/Xiaobitan_Branch_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%A2%A7%E6%BD%AD%E6%94%AF%E7%B7%9A', summary: 'Short branch of the Songshan–Xindian Line.', summaryZh: '松山新店線的短程支線。' },
+      { code: 'O', name: 'Zhonghe–Xinlu Line', zh: '中和新蘆線', termini: 'Nanshijiao — Huilong / Luzhou', terminiZh: '南勢角 — 迴龍／蘆洲', color: '#f8b61c', colorName: 'Orange / 橘色', en: 'https://en.wikipedia.org/wiki/Zhonghe%E2%80%93Xinlu_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%92%8C%E6%96%B0%E8%98%86%E7%B7%9A', summary: 'Branching line serving Sanchong, Luzhou, Xinzhuang and Zhonghe.', summaryZh: '分支路線，服務三重、蘆洲、新莊與中和。' },
+      { code: 'BL', name: 'Bannan Line', zh: '板南線', termini: 'Dingpu — Taipei Nangang Exhibition Center', terminiZh: '頂埔 — 南港展覽館', color: '#0070bd', colorName: 'Blue / 藍色', en: 'https://en.wikipedia.org/wiki/Bannan_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%9D%BF%E5%8D%97%E7%B7%9A', summary: 'High-demand west–east corridor across the metropolitan area.', summaryZh: '橫跨都會區、運量高的東西向走廊。' },
+      { code: 'LG', name: 'Wanda–Zhonghe–Shulin Line', zh: '萬大－中和－樹林線', termini: 'Chiang Kai-shek Memorial Hall — Zhonghe Senior High School (Phase 1); Huilong (Phase 2, planned)', terminiZh: '中正紀念堂 — 中和高中（第一期）；迴龍（第二期規劃）', color: '#c0d72f', colorName: 'Light green / 淺綠色', en: 'https://en.wikipedia.org/wiki/Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E8%90%AC%E5%A4%A7%E2%80%94%E4%B8%AD%E5%92%8C%E2%80%94%E6%A8%B9%E6%9E%97%E7%B7%9A', status: 'Under construction / planned', summary: 'Light Green Line under construction in phases.', summaryZh: '分期興建中的淺綠線。' }
     ],
     stock: [
-      { id: 'tp-c301', name: 'C301', zh: '臺北捷運301型電聯車', article: 'Taipei_Metro_C301', manufacturer: 'Union Carriage & Wagon / Siemens', year: '1997', maxSpeed: '80 km/h', lines: ['R', 'G'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6 cars: DM–T–M + M–T–DM (two coupled 3-car EMU units).', specs: '750 V DC third rail; steel-wheel, high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A_C301%2C_%E5%8C%97%E6%8A%95%E7%AB%99_%2820240901%29.jpg/960px-%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A_C301%2C_%E5%8C%97%E6%8A%95%E7%AB%99_%2820240901%29.jpg', file: '臺北捷運淡水信義線 C301, 北投站 (20240901).jpg' },
-      { id: 'tp-c321', name: 'C321', zh: '臺北捷運321型電聯車', article: 'Taipei_Metro_C321', manufacturer: 'Siemens / Union Carriage & Wagon', year: '2000', maxSpeed: '80 km/h', lines: ['BL'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6 cars: DM–T–M + M–T–DM.', specs: '750 V DC third rail; open-gangway high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/C321_modern_version_at_Ximen_Station_20250718_T1445.jpg/960px-C321_modern_version_at_Ximen_Station_20250718_T1445.jpg', file: 'C321 modern version at Ximen Station 20250718 T1445.jpg' },
-      { id: 'tp-c341', name: 'C341', zh: '臺北捷運341型電聯車', article: 'Taipei_Metro_C341', manufacturer: 'Siemens / Union Carriage & Wagon', year: '2003', maxSpeed: '80 km/h', lines: ['R', 'G', 'O'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6 cars: DM–T–M + M–T–DM.', specs: '750 V DC third rail; high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/C341_1201_at_Ximen_Station_20060531.jpg/960px-C341_1201_at_Ximen_Station_20060531.jpg', file: 'C341 1201 at Ximen Station 20060531.jpg' },
-      { id: 'tp-c371', name: 'C371', zh: '臺北捷運371型電聯車', article: 'Taipei_Metro_C371', manufacturer: 'Kawasaki Heavy Industries / Siemens', year: '2006', maxSpeed: '80 km/h', lines: ['R', 'G', 'O', 'BL'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6 cars: DM–T–M + M–T–DM; some branch-line sets operate as a single 3-car unit.', specs: '750 V DC third rail; high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/C371_on_Tamsui_Line_20090221.jpg/960px-C371_on_Tamsui_Line_20090221.jpg', file: 'C371 on Tamsui Line 20090221.jpg' },
-      { id: 'tp-c381', name: 'C381', zh: '臺北捷運381型電聯車', article: 'Taipei_Metro_C381', manufacturer: 'Kawasaki Heavy Industries / Taiwan Rolling Stock Company', year: '2012', maxSpeed: '80 km/h', lines: ['R', 'G', 'O', 'BL'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6 cars: DM–T–M + M–T–DM.', specs: '750 V DC third rail; train supervision information system.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Taipei_Metro_train_for_Xiangshan_approaching_Guandu_20250814.jpg/960px-Taipei_Metro_train_for_Xiangshan_approaching_Guandu_20250814.jpg', file: 'Taipei Metro train for Xiangshan approaching Guandu 20250814.jpg' },
-      { id: 'tp-val256', name: 'VAL 256', zh: 'VAL 256型電聯車', article: 'Taipei_Metro_VAL256', manufacturer: 'Matra', year: '1996', maxSpeed: '70 km/h', lines: ['BR'], cars: 4, consist: ['C1', 'C2', 'C3', 'C4'], formation: '4 cars: two coupled 2-car EMU sets; the overview article does not specify the motor/trailer order.', specs: '1,880 mm broad gauge; rubber tyres; 750 V DC third rail; automated operation.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Matra_VAL256%2C_Taipei_Metro_20210509.jpg/960px-Matra_VAL256%2C_Taipei_Metro_20210509.jpg', file: 'Matra VAL256, Taipei Metro 20210509.jpg' },
-      { id: 'tp-apm256', name: 'INNOVIA APM 256 / C370', zh: 'INNOVIA APM 256／370型電聯車', article: 'Innovia_APM_256', manufacturer: 'Bombardier Transportation', year: '2009', maxSpeed: '70 km/h', lines: ['BR'], cars: 4, consist: ['C1', 'C2', 'C3', 'C4'], formation: '4 cars: two coupled 2-car EMU sets; individual motor/trailer positions are not specified in the system overview.', specs: 'Rubber-tyred automated people mover; 750 V DC third rail; CITYFLO 650 CBTC.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bombardier_INNOVIA_APM_256_approaching_Daan_Station_20210418.jpg/960px-Bombardier_INNOVIA_APM_256_approaching_Daan_Station_20210418.jpg', file: 'Bombardier INNOVIA APM 256 approaching Daan Station 20210418.jpg' },
-      { id: 'tp-cr381a', name: 'CR381A', zh: 'CR381A型高運量電聯車', article: 'Taipei_Metro', manufacturer: 'Hyundai Rotem', year: '2026 (first set delivered; service planned for 2027)', maxSpeed: '90 km/h design speed', lines: ['R'], cars: 6, consist: ['Car 1', 'Car 2', 'Car 3', 'Car 4', 'Car 5', 'Car 6'], formation: '6-car fixed set; the cited procurement and news reports do not publish the motor/trailer sequence.', specs: '10 trainsets (60 cars) ordered for the Tamsui–Xinyi Line; 750 V DC third rail.', status: 'Incoming / passenger service planned for 2027', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/CR381A_at_Beitou_Depot_TTK_20260731.jpg/960px-CR381A_at_Beitou_Depot_TTK_20260731.jpg', file: 'CR381A at Beitou Depot TTK 20260731.jpg', credit: 'Sinsyuan (CC BY-SA 4.0)', photoAlt: 'CR381A train on the test track at Beitou Depot' }
+      { id: 'tp-c301', name: 'Taipei Metro C301', zh: '台北捷運301型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_C301', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B301%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Kawasaki Heavy Industries / Union Rail Car Partnership', built: '1992–1994', year: '28 March 1997', maxSpeed: '90 km/h design; 80 km/h service', lines: ['R'], cars: 6, consist: ['DM1', 'T', 'M2', '+', 'M2', 'T', 'DM1'], formation: '6 cars: DM1–T–M2 + M2–T–DM1.', fleet: '132 cars (22 six-car sets)', numbering: '001/002–043/044', depot: 'Beitou', specs: '750 V DC third rail; stainless-steel high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A_C301%2C_%E5%8C%97%E6%8A%95%E7%AB%99_%2820240901%29.jpg/960px-%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A_C301%2C_%E5%8C%97%E6%8A%95%E7%AB%99_%2820240901%29.jpg', file: '台北捷運淡水信義線 C301, 北投站 (20240901).jpg', imageCredit: { author: 'Takeshi Aida', license: 'CC BY-SA 2.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B0%B4%E4%BF%A1%E7%BE%A9%E7%B7%9A_C301,_%E5%8C%97%E6%8A%95%E7%AB%99_(20240901).jpg' } },
+      { id: 'tp-c321', name: 'Taipei Metro C321', zh: '台北捷運321型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_C321', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B321%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Siemens / SGP Verkehrstechnik / Union Carriage & Wagon; China Steel assembled 18 sets', built: '1998–1999', year: '10 May 1999', maxSpeed: '90 km/h design; 80 km/h service', lines: ['BL'], cars: 6, consist: ['DM1', 'T', 'M2', '+', 'M2', 'T', 'DM1'], formation: '6 cars: DM1–T–M2 + M2–T–DM1.', fleet: '216 cars (36 six-car sets)', numbering: '101/102–115/116, 175/176, 119/120–171/172', depot: 'Tucheng, Nangang', specs: '750 V DC third rail; stainless-steel high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/C321_modern_version_at_Ximen_Station_20250718_T1445.jpg/960px-C321_modern_version_at_Ximen_Station_20250718_T1445.jpg', file: 'C321 modern version at Ximen Station 20250718 T1445.jpg', imageCredit: { author: 'Daniel.yin2', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:C321_modern_version_at_Ximen_Station_20250718_T1445.jpg' } },
+      { id: 'tp-c341', name: 'Taipei Metro C341', zh: '臺北捷運341型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_C341', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B341%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Siemens / SGP Verkehrstechnik', built: '2003', year: '2004 (EN + ZH infobox); January 2005 (ZH article text)', maxSpeed: '90 km/h design; 80 km/h service', lines: ['BL'], cars: 6, consist: ['DM1', 'T', 'M2', '+', 'M2', 'T', 'DM1'], formation: '6 cars: DM1–T–M2 + M2–T–DM1.', fleet: '36 cars (6 six-car sets)', numbering: '201/202–211/212', depot: 'Tucheng, Nangang', specs: '750 V DC third rail; stainless-steel high-capacity EMU.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/C341_1201_at_Ximen_Station_20060531.jpg/960px-C341_1201_at_Ximen_Station_20060531.jpg', file: 'C341 1201 at Ximen Station 20060531.jpg', imageCredit: { author: '蒼空 翔 / Soar Ao-Kuu', license: 'CC BY-SA 3.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:C341_1201_at_Ximen_Station_20060531.jpg' } },
+      { id: 'tp-c371', name: 'Taipei Metro C371', zh: '台北捷運371型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_C371', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B371%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Kawasaki Heavy Industries / Taiwan Rolling Stock Company', built: '2005–2009', year: '2006 (three-car and six-car sets)', maxSpeed: '90 km/h design; 80 km/h main line; 65 km/h Xiaobitan branch; 25 km/h Xinbeitou branch', lines: ['R', 'R22A', 'G', 'G03A', 'O', 'BL'], cars: 6, consist: ['DM1', 'T', 'M2', '+', 'M2', 'T', 'DM1'], formation: '6 cars: DM1–T–M2 + M2–T–DM1; branch services also use 3-car DM1–T–DM2 sets.', fleet: '321 cars (104 three-car units combine into 52 six-car trains, plus 3 dedicated three-car sets)', depot: 'Xindian, Zhonghe, Luzhou, Xinzhuang, Beitou', specs: '750 V DC third rail; high-capacity EMU, including dedicated branch-line three-car sets.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/C371_on_Tamsui_Line_20090221.jpg/960px-C371_on_Tamsui_Line_20090221.jpg', file: 'C371 on Tamsui Line 20090221.jpg', imageCredit: { author: 'Kirk', license: 'CC BY-SA 3.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:C371_on_Tamsui_Line_20090221.jpg' } },
+      { id: 'tp-c381', name: 'Taipei Metro C381', zh: '台北捷運381型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_C381', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B381%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Kawasaki Heavy Industries / Taiwan Rolling Stock Company', built: '2010–2013', year: '2012', maxSpeed: '90 km/h design; 80 km/h service', lines: ['R', 'G', 'BL'], cars: 6, consist: ['DM1', 'T', 'M2', '+', 'M2', 'T', 'DM1'], formation: '6 cars: DM1–T–M2 + M2–T–DM1, as two coupled three-car sets.', fleet: '144 cars (24 six-car sets)', numbering: '501/502–547/548', depot: 'Beitou, Xindian', specs: '750 V DC third rail; train supervision information system.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Taipei_Metro_train_for_Xiangshan_approaching_Guandu_20250814.jpg/960px-Taipei_Metro_train_for_Xiangshan_approaching_Guandu_20250814.jpg', file: 'Taipei Metro train for Xiangshan approaching Guandu 20250814.jpg', imageCredit: { author: 'Sinsyuan', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Taipei_Metro_train_for_Xiangshan_approaching_Guandu_20250814.jpg' } },
+      { id: 'tp-val256', name: 'Taipei Metro VAL256', zh: '台北捷運VAL256型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro_VAL256', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8BVAL256%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'GEC Alsthom (Matra VAL family)', built: '1989–1993', year: '1996', maxSpeed: '80 km/h design; 70 km/h service', lines: ['BR'], cars: 4, consist: ['C1', 'C2', '+', 'C3', 'C4'], formation: '4 cars per train: two coupled two-car trainsets; any two units can be coupled.', fleet: '102 cars (51 two-car units)', depot: 'Muzha', specs: 'Rubber-tyred automated metro; 750 V DC third rail.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Matra_VAL256%2C_Taipei_Metro_20210509.jpg/960px-Matra_VAL256%2C_Taipei_Metro_20210509.jpg', file: 'Matra VAL256, Taipei Metro 20210509.jpg', imageCredit: { author: 'Subscriptshoe9', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Matra_VAL256,_Taipei_Metro_20210509.jpg' } },
+      { id: 'tp-apm256', name: 'Bombardier Innovia APM 256', zh: '龐巴迪INNOVIA APM 256型電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Innovia_APM_256', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E9%BE%90%E5%B7%B4%E8%BF%AAINNOVIA_APM_256%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Bombardier Transportation (now Alstom)', built: '2006–2009', year: '4 July 2009', maxSpeed: '80 km/h design; 70 km/h service', lines: ['BR'], cars: 4, consist: ['101', '201', '+', '102', '202'], formation: '4 cars per train: two coupled two-car units; each unit has one 101-series and one 201-series car.', fleet: '202 cars (101 two-car units)', numbering: '101–201 through 201–301 unit pairs', depot: 'Muzha, Neihu', specs: 'Rubber-tyred automated people mover; 750 V DC third rail; CITYFLO 650 CBTC.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bombardier_INNOVIA_APM_256_approaching_Daan_Station_20210418.jpg/960px-Bombardier_INNOVIA_APM_256_approaching_Daan_Station_20210418.jpg', file: 'Bombardier INNOVIA APM 256 approaching Daan Station 20210418.jpg', imageCredit: { author: 'Subscriptshoe9', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bombardier_INNOVIA_APM_256_approaching_Daan_Station_20210418.jpg' } },
+      { id: 'tp-cr381a', name: 'Taipei Metro CR381A', zh: 'CR381A型高運量電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Taipei_Metro', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B', manufacturer: 'Hyundai Rotem', built: '2026–2028', year: 'Planned for 2027', maxSpeed: '90 km/h design; 80 km/h service', lines: ['R'], cars: 6, consist: ['DM', 'T', 'M', '+', 'M', 'T', 'DM'], formation: '6-car train in DM–T–M + M–T–DM configuration, as two three-car sets.', fleet: '60 cars (10 six-car sets)', depot: 'Beitou', specs: 'On order for the Tamsui–Xinyi Line; 750 V DC third rail.', status: 'Incoming / on order', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/CR381A_at_Beitou_Depot_TTK_20260731.jpg/960px-CR381A_at_Beitou_Depot_TTK_20260731.jpg', file: 'CR381A at Beitou Depot TTK 20260731.jpg', imageCredit: { author: 'Sinsyuan', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:CR381A_at_Beitou_Depot_TTK_20260731.jpg' }, photoAlt: 'CR381A train on the test track at Beitou Depot' },
+      { id: 'tp-wanda-metropolis', name: 'Alstom Metropolis (Wanda–Zhonghe–Shulin Line)', zh: '萬大－中和－樹林線阿爾斯通大都會列車', articleUrl: 'https://en.wikipedia.org/wiki/Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E8%90%AC%E5%A4%A7%E2%80%94%E4%B8%AD%E5%92%8C%E2%80%94%E6%A8%B9%E6%9E%97%E7%B7%9A', manufacturer: 'Alstom', built: '2023–', year: 'Planned; line under construction', maxSpeed: '90 km/h design; 80 km/h service', lines: ['LG'], cars: 4, consist: ['Car 1', 'Car 2', 'Car 3', 'Car 4'], formation: 'Wikipedia line articles describe four-car trainsets; the supplied reference table instead lists 70 trains / 140 cars (two cars per train).', fleet: 'Supplied reference table: 70 trains / 140 cars. Wikipedia line articles differ: English lists 19 sets; Traditional Chinese lists 35 four-car trains.', numbering: '1101 onward (supplied reference table)', depot: 'Jincheng', specs: 'Driverless medium-capacity Metropolis trains for the Wanda–Zhonghe–Shulin Line.', status: 'Upcoming / line under construction', photo: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/First_unit_of_the_Alstom_Metropolis_train_of_Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line_revealed_at_the_Jincheng_depot.jpg/960px-First_unit_of_the_Alstom_Metropolis_train_of_Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line_revealed_at_the_Jincheng_depot.jpg', file: 'First unit of the Alstom Metropolis train of Wanda–Zhonghe–Shulin Line revealed at the Jincheng depot.jpg', imageCredit: { author: 'Taipei City Government Department of Rapid Transit Systems', license: 'Attribution (Wikimedia Commons)', sourceUrl: 'https://commons.wikimedia.org/wiki/File:First_unit_of_the_Alstom_Metropolis_train_of_Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line_revealed_at_the_Jincheng_depot.jpg' } }
     ]
   },
   {
@@ -117,16 +120,16 @@ const taiwanSystemsData = [
     en: 'https://en.wikipedia.org/wiki/New_Taipei_Metro',
     zh: 'https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B',
     lines: [
-      { code: 'V', name: 'Danhai Light Rail', zh: '淡海輕軌', termini: 'Hongshulin — Kanding / Fisherman’s Wharf', terminiZh: '紅樹林 — 崁頂／漁人碼頭', color: '#66a84f', summary: 'Two light-rail routes serving Tamsui and the Danhai New Town.', summaryZh: '服務淡水及淡海新市鎮的兩條輕軌路線。' },
-      { code: 'K', name: 'Ankeng Light Rail', zh: '安坑輕軌', termini: 'Shisizhang — Shuangcheng', terminiZh: '十四張 — 雙城', color: '#1e8fa7', summary: 'Light rail linking Ankeng with the Circular Line.', summaryZh: '連接安坑與環狀線的輕軌路線。' },
-      { code: 'Y', name: 'Circular Line', zh: '環狀線', termini: 'New Taipei Industrial Park — Dapinglin', terminiZh: '新北產業園區 — 大坪林', color: '#e6c528', summary: 'Automated medium-capacity metro route across New Taipei.', summaryZh: '橫越新北市的無人駕駛中運量捷運路線。' },
-      { code: 'LB', name: 'Sanying Line', zh: '三鶯線', termini: 'Dingpu — Yingge', terminiZh: '頂埔 — 鶯歌', color: '#26a3bd', summary: 'Automated rapid-transit line serving Sanxia and Yingge.', summaryZh: '服務三峽與鶯歌的自動化捷運路線。' }
+      { code: 'V', name: 'Danhai LRT', zh: '淡海輕軌', termini: 'Hongshulin — Kanding (Green Mountain Line) / Fisherman’s Wharf (Blue Coast Line)', terminiZh: '紅樹林 — 崁頂（綠山線）／淡水漁人碼頭（藍海線）', color: '#e5554f', colorName: 'Vermilion / 朱紅色', en: 'https://en.wikipedia.org/wiki/Danhai_LRT', zhUrl: 'https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B5%B7%E8%BC%95%E8%BB%8C', summary: 'Two light-rail routes serving Tamsui and Danhai New Town.', summaryZh: '服務淡水及淡海新市鎮的兩條輕軌路線。' },
+      { code: 'K', name: 'Ankeng LRT', zh: '安坑輕軌', termini: 'Shuangcheng — Shisizhang', terminiZh: '雙城 — 十四張', color: '#c3b091', colorName: 'Khaki / 卡其色', en: 'https://en.wikipedia.org/wiki/Ankeng_LRT', zhUrl: 'https://zh.wikipedia.org/wiki/%E5%AE%89%E5%9D%91%E8%BC%95%E8%BB%8C', serviceDate: 'Opened 10 February 2023; service began 11 February 2023 / 2023年2月10日通車，2月11日開始營運', summary: 'Light rail linking Ankeng with the Circular Line at Shisizhang.', summaryZh: '連接安坑與十四張環狀線的輕軌路線。' },
+      { code: 'Y', name: 'Circular Line', zh: '環狀線', termini: 'New Taipei Industrial Park — Dapinglin', terminiZh: '新北產業園區 — 大坪林', color: '#ffdb00', colorName: 'Yellow / 黃色', en: 'https://en.wikipedia.org/wiki/Circular_Line_(Taipei_metropolitan_area)', zhUrl: 'https://zh.wikipedia.org/wiki/%E7%92%B0%E7%8B%80%E7%B7%9A_(%E5%8F%B0%E5%8C%97%E9%83%BD%E6%9C%83%E5%8D%80)', summary: 'Automated medium-capacity metro route across New Taipei; currently operated by New Taipei Metro, formerly Taipei Metro.', summaryZh: '橫越新北市的無人駕駛中運量捷運路線，目前由新北捷運營運，曾由臺北捷運營運。' },
+      { code: 'LB', name: 'Sanying Line', zh: '三鶯線', termini: 'Dingpu — Yingge', terminiZh: '頂埔 — 鶯歌', color: '#79bce8', colorName: 'Light blue / 淡藍色', en: 'https://en.wikipedia.org/wiki/Sanying_Line', zhUrl: 'https://zh.wikipedia.org/wiki/%E4%B8%89%E9%B6%AF%E7%B7%9A', summary: 'Automated rapid-transit line serving Sanxia and Yingge.', summaryZh: '服務三峽與鶯歌的自動化捷運路線。' }
     ],
     stock: [
-      { id: 'nt-danhai-lrv', name: 'Danhai LRV', zh: '淡海輕軌電聯車', article: 'Danhai_LRV', manufacturer: 'Taiwan Rolling Stock Company / Voith Engineering Services', year: '2018', maxSpeed: '70 km/h under overhead; 50 km/h battery operation', lines: ['V'], cars: 5, consist: ['Mc1', 'S1', 'T', 'S2', 'Mc2'], formation: '5 modules: Mc1–S1–T–S2–Mc2; powered bogies on modules 1 and 5, unpowered bogie on module 3.', specs: '34.45 m; 62 seated / 265 total capacity; standard gauge.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/New_Taipei_Metro_Danhai_Light_Rail_Train_2018-12-29.jpg/960px-New_Taipei_Metro_Danhai_Light_Rail_Train_2018-12-29.jpg', file: 'New Taipei Metro Danhai Light Rail Train 2018-12-29.jpg' },
-      { id: 'nt-ankeng-lrv', name: 'Ankeng LRV', zh: '安坑輕軌電聯車', article: 'Ankeng_LRT', articleUrl: 'https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E5%AE%89%E5%9D%91%E8%BC%95%E8%BB%8C%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Taiwan Rolling Stock Company / Voith Engineering Services', year: '2023', maxSpeed: '70 km/h under overhead; 50 km/h battery operation', lines: ['K'], cars: 5, consist: ['Mc1', 'S1', 'T', 'S2', 'Mc2'], formation: '5 modules: Mc1–S1–T–S2–Mc2; powered bogies on modules 1 and 5, unpowered bogie on module 3.', specs: '34.45 m; 265 passenger capacity; standard gauge; modules 2 and 4 have no bogies.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/New_Taipei_Ankang_LRT%2C_Shuangcheng_%2820240114b%29_%2853560453072%29.jpg/960px-New_Taipei_Ankang_LRT%2C_Shuangcheng_%2820240114b%29_%2853560453072%29.jpg', file: 'New Taipei Ankang LRT, Shuangcheng (20240114b) (53560453072).jpg' },
-      { id: 'nt-c610', name: 'C610 / Circular Line EMU', zh: '新北捷運環狀線電聯車（C610）', article: 'New_Taipei_Metro_C610', manufacturer: 'Hitachi Rail Italy / Taiwan Rolling Stock Company', year: '2020', maxSpeed: '90 km/h design; 80 km/h service', lines: ['Y'], cars: 4, consist: ['A', 'C', 'D', 'B'], formation: '4 cars: A–C–D–B; two permanently coupled identical 2-car units, with open gangways.', specs: 'Standard gauge; driverless operation; 17 trainsets / 68 cars.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRTC_Circular_Line_EMU_train_by_ntpcdorts.jpg/960px-TRTC_Circular_Line_EMU_train_by_ntpcdorts.jpg', file: 'TRTC Circular Line EMU train by ntpcdorts.jpg' },
-      { id: 'nt-sanying-emu', name: 'Sanying Line EMU', zh: '三鶯線電聯車', article: 'Sanying_line', manufacturer: 'Hitachi Rail Italy', year: '2026 (planned / initial fleet built from 2023)', maxSpeed: '90 km/h design; 80 km/h service', lines: ['LB'], cars: 4, consist: ['C1', 'C2', 'C3', 'C4'], formation: '4-car open-gangway EMU; detailed motor/trailer order is not published in the system fleet table.', specs: '58 cars planned for the line; standard gauge.', status: 'New fleet / service rollout', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Sanying_Line_EMU_%40LB01_20260630%2810%29.jpg/960px-Sanying_Line_EMU_%40LB01_20260630%2810%29.jpg', file: 'Sanying Line EMU @LB01 20260630(10).jpg', credit: 'Sinsyuan (CC BY-SA 4.0)', photoAlt: 'Sanying Line EMU at Dingpu Station' }
+      { id: 'nt-danhai-lrv', name: 'Danhai LRV', zh: '淡海輕軌電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Danhai_LRV', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E6%B7%A1%E6%B5%B7%E8%BC%95%E8%BB%8C%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Taiwan Rolling Stock Company (TRSC), with Voith Engineering Services', built: '2016–2017', year: '23 December 2018', maxSpeed: '70 km/h overhead; 50 km/h battery operation', lines: ['V'], cars: 5, consist: ['Mc1', 'S1', 'T', 'S2', 'Mc2'], formation: '5 articulated modules: Mc1–S1–T–S2–Mc2; powered bogies on modules 1 and 5, unpowered bogie on module 3.', fleet: '15 five-module trainsets', numbering: '101–115', specs: '34.45 m; 62 seated / 265 total capacity; standard gauge.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/New_Taipei_Metro_Danhai_Light_Rail_Train_2018-12-29.jpg/960px-New_Taipei_Metro_Danhai_Light_Rail_Train_2018-12-29.jpg', file: 'New Taipei Metro Danhai Light Rail Train 2018-12-29.jpg', imageCredit: { author: 'Subscriptshoe9', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:New_Taipei_Metro_Danhai_Light_Rail_Train_2018-12-29.jpg' } },
+      { id: 'nt-ankeng-lrv', name: 'Ankeng LRT Tram', zh: '安坑輕軌電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Ankeng_LRT', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%AE%89%E5%9D%91%E8%BC%95%E8%BB%8C', manufacturer: 'Taiwan Rolling Stock Company (TRSC)', built: '2017–2022', year: '11 February 2023 (service; opened 10 February)', maxSpeed: '70 km/h under overhead power; 50 km/h on battery', lines: ['K'], cars: 5, consist: ['Mc1', 'S1', 'T', 'S2', 'Mc2'], formation: '5 articulated modules, similar to the Danhai LRV; partial battery operation with 750 V DC overhead catenary.', fleet: '75 cars (15 five-car trainsets)', specs: 'Taiwan-built TRSC tram; 750 V DC overhead catenary and battery operation on selected sections.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/New_Taipei_Ankang_LRT%2C_Shuangcheng_%2820240114b%29_%2853560453072%29.jpg/960px-New_Taipei_Ankang_LRT%2C_Shuangcheng_%2820240114b%29_%2853560453072%29.jpg', file: 'New Taipei Ankang LRT, Shuangcheng (20240114b) (53560453072).jpg', imageCredit: { author: 'Takeshi Aida', license: 'CC BY-SA 2.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:New_Taipei_Ankang_LRT,_Shuangcheng_(20240114b)_(53560453072).jpg' } },
+      { id: 'nt-c610', name: 'New Taipei Metro C610', zh: '台北捷運610型電聯車（環狀線電聯車）', articleUrl: 'https://en.wikipedia.org/wiki/New_Taipei_Metro_C610', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B610%E5%9E%8B%E9%9B%BB%E8%81%AF%E8%BB%8A', manufacturer: 'Hitachi Rail Italy / Taiwan Rolling Stock Company (final assembly)', built: '2016–2018', year: '2020', maxSpeed: '90 km/h design; 80 km/h service', lines: ['Y'], cars: 4, consist: ['A', 'C', 'D', 'B'], formation: '4 cars: A–C–D–B; two permanently coupled two-car units with open gangways.', fleet: '68 cars (17 four-car sets)', depot: 'Xindian', specs: 'Standard gauge; driverless medium-capacity metro.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRTC_Circular_Line_EMU_train_by_ntpcdorts.jpg/960px-TRTC_Circular_Line_EMU_train_by_ntpcdorts.jpg', file: 'TRTC Circular Line EMU train by ntpcdorts.jpg', imageCredit: { author: 'Department of Rapid Transit Systems, New Taipei City Government', license: 'Public domain in Taiwan (PD-ROC-exempt)', sourceUrl: 'https://commons.wikimedia.org/wiki/File:TRTC_Circular_Line_EMU_train_by_ntpcdorts.jpg' } },
+      { id: 'nt-sanying-emu', name: 'Hitachi Rail Italy Driverless Metro (Sanying Line)', zh: '三鶯線電聯車', articleUrl: 'https://en.wikipedia.org/wiki/Sanying_Line', articleZhUrl: 'https://zh.wikipedia.org/wiki/%E4%B8%89%E9%B6%AF%E7%B7%9A', manufacturer: 'Hitachi Rail; manufactured at Kasado Works, Yamaguchi, Japan (Hitachi Rail Italy design)', built: '2023–2026', year: '30 June 2026', maxSpeed: '80 km/h', lines: ['LB'], cars: 2, consist: ['Car 1', '+', 'Car 2'], formation: '2-car medium-capacity driverless trainset; detailed motor/trailer designation is not stated in the supplied reference.', fleet: '58 cars (29 two-car sets)', depot: 'Sanxia', specs: 'Hitachi Rail Italy Driverless Metro; manufactured at Kasado Works in Yamaguchi, Japan, not Pistoia, Italy.', photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Sanying_Line_EMU_%40LB01_20260630%2810%29.jpg/960px-Sanying_Line_EMU_%40LB01_20260630%2810%29.jpg', file: 'Sanying Line EMU @LB01 20260630(10).jpg', imageCredit: { author: 'Sinsyuan', license: 'CC BY-SA 4.0', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Sanying_Line_EMU_%40LB01_20260630(10).jpg' }, photoAlt: 'Sanying Line EMU at Dingpu Station' }
     ]
   },
   {
@@ -242,6 +245,10 @@ function getTaiwanModelUrl(stock) {
   return stock.articleUrl || `https://en.wikipedia.org/wiki/${stock.article}`;
 }
 
+function getTaiwanModelZhUrl(stock) {
+  return stock.articleZhUrl || stock.system.zh;
+}
+
 function createTaiwanPhoto(stock, modal = false) {
   const figure = document.createElement(modal ? 'figure' : 'div');
   figure.className = modal ? 'taiwan-modal-photo' : 'taiwan-stock-photo';
@@ -266,8 +273,17 @@ function createTaiwanPhoto(stock, modal = false) {
   if (modal) {
     const caption = document.createElement('figcaption');
     if (stock.file) {
-      const credit = stock.credit ? `Photo: ${stock.credit} · Wikimedia Commons` : 'Photo via Wikimedia Commons';
-      caption.append(createTaiwanLink(`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(stock.file).replace(/%20/g, '_')}`, credit));
+      const sourceUrl = stock.imageCredit?.sourceUrl || `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(stock.file).replace(/%20/g, '_')}`;
+      const imageCredit = stock.imageCredit;
+      if (imageCredit) {
+        caption.append(
+          document.createTextNode(`Photo: ${imageCredit.author} · ${imageCredit.license} · `),
+          createTaiwanLink(sourceUrl, 'Wikimedia Commons source')
+        );
+      } else {
+        const credit = stock.credit ? `Photo: ${stock.credit} · Wikimedia Commons` : 'Photo via Wikimedia Commons';
+        caption.append(createTaiwanLink(sourceUrl, credit));
+      }
     } else {
       caption.textContent = 'Photo fallback: no model-specific Wikimedia image listed.';
     }
@@ -312,7 +328,10 @@ function renderTaiwanSystems() {
     titleZh.lang = 'zh-Hant';
     titleZh.textContent = system.nameZh;
     const description = document.createElement('p');
-    description.textContent = `${system.lines.length} operational ${system.lines.length === 1 ? 'line' : 'lines'} · ${system.stock.length} rolling-stock profiles`;
+    const isTaipeiMetro = system.id === 'taipei' || system.id === 'new-taipei';
+    description.textContent = isTaipeiMetro
+      ? `${system.lines.length} ${system.lines.length === 1 ? 'line' : 'lines'} · ${system.stock.length} rolling-stock profiles`
+      : `${system.lines.length} operational ${system.lines.length === 1 ? 'line' : 'lines'} · ${system.stock.length} rolling-stock profiles`;
     const sources = document.createElement('div');
     sources.className = 'taiwan-system-sources';
     sources.append(createTaiwanLink(system.en, 'English Wikipedia'), createTaiwanLink(system.zh, '繁體中文維基百科'));
@@ -336,15 +355,45 @@ function renderTaiwanSystems() {
       nameZh.className = 'taiwan-line-zh';
       nameZh.lang = 'zh-Hant';
       nameZh.textContent = line.zh;
+      const cardDetails = [lineTitle, nameZh];
+      if (line.colorName) {
+        const color = document.createElement('p');
+        color.className = 'taiwan-line-color';
+        color.textContent = `Line color / 路線顏色: ${line.colorName}`;
+        cardDetails.push(color);
+      }
       const termini = document.createElement('p');
       termini.className = 'taiwan-line-termini';
       termini.innerHTML = '<strong>Termini / 起訖站</strong> ';
       termini.append(document.createTextNode(`${line.termini} · ${line.terminiZh}`));
+      cardDetails.push(termini);
+      if (line.serviceDate) {
+        const serviceDate = document.createElement('p');
+        serviceDate.className = 'taiwan-line-service';
+        serviceDate.textContent = line.serviceDate;
+        cardDetails.push(serviceDate);
+      }
+      card.append(...cardDetails);
       const summary = document.createElement('p');
       summary.className = 'taiwan-line-summary';
       summary.innerHTML = '<strong>About / 簡介</strong> ';
       summary.append(document.createTextNode(`${line.summary} ${line.summaryZh}`));
-      card.append(lineTitle, nameZh, termini, summary);
+      card.append(summary);
+      if (line.status) {
+        const status = document.createElement('p');
+        status.className = 'taiwan-line-status';
+        status.textContent = line.status;
+        card.append(status);
+      }
+      if (line.en && line.zhUrl) {
+        const lineSources = document.createElement('div');
+        lineSources.className = 'taiwan-line-sources';
+        lineSources.append(
+          createTaiwanLink(line.en, 'English Wikipedia'),
+          createTaiwanLink(line.zhUrl, '繁體中文維基百科')
+        );
+        card.append(lineSources);
+      }
       lines.append(card);
     });
 
@@ -380,7 +429,7 @@ function renderTaiwanSystems() {
       served.textContent = `System & line(s) / 系統與路線: ${system.nameZh} · ${lineNames}`;
       const highlights = document.createElement('ul');
       highlights.className = 'train-highlights';
-      [`${stock.manufacturer} · ${stock.year}`, `${stock.cars}-car formation · ${stock.maxSpeed}`, stock.formation].forEach(text => {
+      [`${stock.manufacturer} · ${stock.year}`, `${stock.cars}-car formation · ${stock.maxSpeed}`, ...(isTaipeiMetro && stock.fleet ? [stock.fleet] : []), stock.formation].forEach(text => {
         const item = document.createElement('li');
         item.textContent = text;
         highlights.append(item);
@@ -397,9 +446,19 @@ function renderTaiwanSystems() {
       button.textContent = 'View Specifications';
       actions.append(button);
       copy.append(meta, modelTitle, served, highlights, consist, actions);
-      if (stock.article) {
-        const modelSource = createTaiwanLink(getTaiwanModelUrl(stock), 'Model article · Wikipedia', 'taiwan-stock-source');
-        copy.append(modelSource);
+      if (stock.article || stock.articleUrl) {
+        if (stock.articleZhUrl && stock.articleUrl) {
+          const modelSources = document.createElement('div');
+          modelSources.className = 'taiwan-stock-sources';
+          modelSources.append(
+            createTaiwanLink(getTaiwanModelUrl(stock), 'English Wikipedia'),
+            createTaiwanLink(getTaiwanModelZhUrl({ ...stock, system }), '繁體中文維基百科')
+          );
+          copy.append(modelSources);
+        } else {
+          const modelSource = createTaiwanLink(getTaiwanModelUrl(stock), 'Model article · Wikipedia', 'taiwan-stock-source');
+          copy.append(modelSource);
+        }
       }
       card.append(copy);
       stockGrid.append(card);
@@ -1188,6 +1247,229 @@ const torisukaWorldPois = [
   }
 ];
 
+const mtrArabianNotableBuilds = [
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Inaya City Station — [NEW] Underground Station Entrance',
+    summary: 'Modern white underground station entrance with glass façade, custom "M Inaya City Station" signage, and a vertical lift shaft connecting straight down to the concourse and fare gates.',
+    images: [
+      { src: 'assets/minecraft/arabian/[NEW] Inaya City - underground station entrance1.jpg', caption: 'Exterior corner view of the new underground entrance pavilion' },
+      { src: 'assets/minecraft/arabian/[NEW] Inaya City - underground station entrance2.jpg', caption: 'Front entrance featuring "M Inaya City Station" signage and lift lobby' },
+      { src: 'assets/minecraft/arabian/[NEW] Inaya City - underground station entrance3.jpg', caption: 'Underground cutaway showing the lift shaft descending to the concourse and fare gates' }
+    ]
+  },
+  {
+    category: 'scenic-viaducts',
+    categoryLabel: 'Scenic / Viaducts',
+    title: 'Shahdija Station — Scenic Elevated Crossing',
+    summary: 'Scenic elevated viaduct junction featuring dual station halls, overhead catenary wires, and multi-level track crossings.',
+    images: [{ src: 'assets/minecraft/arabian/[SCENIC] Shahdija Station.jpg', caption: 'Elevated viaduct crossing with Sound Transit Link LRV and dual station halls' }]
+  },
+  {
+    category: 'scenic-viaducts',
+    categoryLabel: 'Scenic / Viaducts',
+    title: 'Fatima West Interchange — Scenic Elevated Junction',
+    summary: 'Sweeping multi-level elevated viaduct junction across the desert featuring curving branch tracks, overhead catenary, and a train rounding the lower curve.',
+    images: [{ src: 'assets/minecraft/arabian/[SCENIC] Fatima West Interchange.jpg', caption: 'Aerial view of the multi-level curving viaduct interchange across the desert' }]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Zahra Station — Prototype Elevated Stacked Configuration',
+    summary: 'Multi-level sandstone elevated interchange with stacked platforms, central escalators, full-height platform screen doors, and overhead PIDs serving multiple lines.',
+    images: [
+      { src: 'assets/minecraft/arabian/Zahra - prototype elevated stacked configuration1.jpg', caption: 'Sunset exterior view of the stacked sandstone station with approaching train and dual-level viaducts' },
+      { src: 'assets/minecraft/arabian/Zahra - prototype elevated stacked configuration2.jpg', caption: 'Upper stacked platform level with dual escalators, PSDs, and overhead PIDs' },
+      { src: 'assets/minecraft/arabian/Zahra - prototype elevated stacked configuration3.jpg', caption: 'Platform walkway overlooking the escalator atrium and arrival displays' },
+      { src: 'assets/minecraft/arabian/Zahra - prototype elevated stacked configuration4.jpg', caption: 'Full exterior elevation showcasing the stacked sandstone station structure' },
+      { src: 'assets/minecraft/arabian/Zahra - prototype elevated stacked configuration5.jpg', caption: 'Top-down aerial view showing the symmetrical roof grid and diverging viaduct tracks' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Fatimakanis Station — First-Gen Prototype Elevated Island Platforms',
+    summary: 'First-generation elevated island-platform station along a curved viaduct approach, featuring teal roundels, ground-level fare gates, ticket machines, and overhead catenary.',
+    images: [
+      { src: 'assets/minecraft/arabian/First_gen_Fatimakanis_prototype_elevated_island_platforms1.jpg', caption: 'Exterior elevated viaduct and curved approach into the desert station' },
+      { src: 'assets/minecraft/arabian/First_gen_Fatimakanis_prototype_elevated_island_platforms2.jpg', caption: 'Elevated island platform with PIDs, platform gates, and Link LRV' },
+      { src: 'assets/minecraft/arabian/First_gen_Fatimakanis_prototype_elevated_island_platforms3.jpg', caption: 'Ground concourse interior with fare gates, signage, and lift access' },
+      { src: 'assets/minecraft/arabian/First_gen_Fatimakanis_prototype_elevated_island_platforms4.jpg', caption: 'Main entrance framed by Fatimakanis roundels and "M Fatimakanis Station" signage' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Nora Station — First-Gen Prototype Elevated Side Platforms',
+    summary: 'Elevated side-platform station clad in sandstone with a bold red overhang, diamond "NORA" roundel, dual entrance escalators, and a bright glazed roof grid.',
+    images: [
+      { src: 'assets/minecraft/arabian/[1st-gen] Nora - prototype elevated side platforms1.jpg', caption: 'Sunset exterior aerial view showing the curved glazed roof, bold red trim bands, diamond roundel, and elevated viaduct' },
+      { src: 'assets/minecraft/arabian/[1st-gen] Nora - prototype elevated side platforms2.jpg', caption: 'Front entrance with "NORA" diamond roundel, red overhang, and dual escalators' },
+      { src: 'assets/minecraft/arabian/[1st-gen] Nora - prototype elevated side platforms3.jpg', caption: 'Concourse hall with fare gates and custom wall art' },
+      { src: 'assets/minecraft/arabian/[1st-gen] Nora - prototype elevated side platforms4.jpg', caption: 'Side platform with red/blue train, platform screen doors, and glazed roof grid' }
+    ]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Al Qusais Station — First-Gen Underground Island Platforms (2 Tracks)',
+    summary: 'High-ceiling underground station cavern featuring red architectural accent stripes, central lift core, island platform with PIDs, and tiled concourse with customer service centre.',
+    images: [
+      { src: 'assets/minecraft/arabian/1st_gen_Al_Qusais_underground_island_platforms_with_two_tracks1.jpg', caption: 'High-ceiling underground cavern with red accent stripes and dual PIDs' },
+      { src: 'assets/minecraft/arabian/1st_gen_Al_Qusais_underground_island_platforms_with_two_tracks2.jpg', caption: 'Concourse fare gates, "M Al Qusais Station" signage, and customer service centre' },
+      { src: 'assets/minecraft/arabian/1st_gen_Al_Qusais_underground_island_platforms_with_two_tracks3.jpg', caption: 'Island platform looking down toward the central lift core' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Arwabalda Station — First-Gen Prototype Elevated Station (4 Tracks)',
+    summary: 'Large 4-track elevated station featuring a teal-trimmed curved canopy over dark stone-brick piers, overhead catenary, and a spacious ground-level concourse beneath the viaduct.',
+    images: [
+      { src: 'assets/minecraft/arabian/1st_gen_Arwabalda_prototype_elevated_station_with_4_tracks1.jpg', caption: 'Exterior aerial view of the teal-trimmed elevated canopy over the desert village' },
+      { src: 'assets/minecraft/arabian/1st_gen_Arwabalda_prototype_elevated_station_with_4_tracks2.jpg', caption: 'Interior track-level view showing the 4-track layout and blue roundels' },
+      { src: 'assets/minecraft/arabian/1st_gen_Arwabalda_prototype_elevated_station_with_4_tracks3.jpg', caption: 'Stone-brick concourse hall beneath the viaduct with exit signage and escalators' },
+      { src: 'assets/minecraft/arabian/1st_gen_Arwabalda_prototype_elevated_station_with_4_tracks4.jpg', caption: 'Ground-level facade with dark stone-brick piers, teal roundels, and fare gate entrance' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Laylamadina Station — First-Gen Small Elevated Side Platforms',
+    summary: 'Compact sandstone elevated station with side platforms, ground-level glass-partitioned service counter, yellow Line 1 signage toward Tayla South, and adjacent desert village.',
+    images: [
+      { src: 'assets/minecraft/arabian/1st_gen_Laylamadina_small_elevated_side_platforms_configuration1.jpg', caption: 'Exterior sandstone elevated station with approaching train and adjacent village' },
+      { src: 'assets/minecraft/arabian/1st_gen_Laylamadina_small_elevated_side_platforms_configuration2.jpg', caption: 'Concourse interior with dark flooring, glass-partitioned counter, and fare gates' },
+      { src: 'assets/minecraft/arabian/1st_gen_Laylamadina_small_elevated_side_platforms_configuration3.jpg', caption: 'Side platform with yellow Line 1 "to Tayla South" signage, PIDs, and PSDs' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Noor Station — Second-Gen Small Elevated Side Platforms',
+    summary: 'Second-generation white elevated side-platform station with orange roundels, sleek dark-floored concourse, full-height platform screen doors, and yellow Line 1 signage toward Tayla South.',
+    images: [
+      { src: 'assets/minecraft/arabian/2nd_gen_Noor_small_elevated_side_platforms_configuration1.jpg', caption: 'Sunset exterior of the white elevated station with orange roundels and desert tower' },
+      { src: 'assets/minecraft/arabian/2nd_gen_Noor_small_elevated_side_platforms_configuration2.jpg', caption: 'Concourse interior with dark flooring, glass service counter, clock, and fare gates' },
+      { src: 'assets/minecraft/arabian/2nd_gen_Noor_small_elevated_side_platforms_configuration3.jpg', caption: 'Bright white side platform with full-height PSDs, yellow Line 1 signage, clock, and PIDs' }
+    ]
+  }
+];
+
+const mtrAstraNotableBuilds = [
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Coral Inlet Station — PSD Trial',
+    summary: 'High-ceiling underground island platform testing full-height platform screen doors, bold red accent stripes, dual escalators, and overhead PIDs.',
+    images: [{ src: 'assets/minecraft/astra/coral-inlet - PSD trial.jpg', caption: 'Underground island platform with red accent stripes, full-height PSDs, dual escalators, and PIDs' }]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Hexfen Station — PSD Trial',
+    summary: 'Dual-track underground side-platform station testing platform screen doors, overhead catenary, and clean concrete tunnel framing.',
+    images: [{ src: 'assets/minecraft/astra/hexfen - PSD trial.jpg', caption: 'Track-level view of the dual-track tunnel, side platform screen doors, and overhead catenary' }]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Sunspire Station — PSD Trial',
+    summary: 'Underground side-platform station featuring half-height platform screen doors, green patterned platform flooring, overhead catenary, and clean wayfinding signage.',
+    images: [{ src: 'assets/minecraft/astra/Sunspire - PSD trial.jpg', caption: 'Track-level view of the half-height PSDs, green patterned platform flooring, and overhead catenary' }]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Sandbar Marina Station — Underground Island Platforms (Extended)',
+    summary: 'Extended underground island-platform cavern with blue architectural accent stripes, central lift core, dual escalators, and overhead PIDs.',
+    images: [
+      { src: 'assets/minecraft/astra/Sandbar_Marina_underground_island_platforms_with_two_tracks_extended.jpg', caption: 'Extended island platform with blue accent stripes, lift core, PIDs, and arriving train' },
+      { src: 'assets/minecraft/astra/Sandbar_Marina_underground_island_platforms_with_two_tracks_extended (2).jpg', caption: 'Opposite view facing the dual escalators up to the concourse' },
+      { src: 'assets/minecraft/astra/Sandbar_Marina_underground_island_platforms_with_two_tracks_extended (3).jpg', caption: 'Elevated overview looking down the entire blue-accented island platform cavern' }
+    ]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Tempest Reach Station — Outer Express Tracks Configuration',
+    summary: 'Underground side platform featuring red overhead trim, PIDs displaying Coral Inlet and Meridian Point services, and an outer express track running inside a curved tunnel.',
+    images: [{ src: 'assets/minecraft/astra/tempest reach - outer express tracks configuration.jpg', caption: 'Side platform with red trim, PIDs, and outer express track passing inside the curved tunnel' }]
+  },
+  {
+    category: 'underground-stations',
+    categoryLabel: 'Underground Stations',
+    title: 'Greenwood Station — Side Platforms with Express Tracks',
+    summary: 'Four-track underground station with local side platforms flanking central express tracks, topped by a spacious coffered-ceiling concourse with green accent pillars.',
+    images: [
+      { src: 'assets/minecraft/astra/[NEW] Greenwood - side platforms with express tracks1.jpg', caption: 'Track-level view showing local side platforms flanking the central express tracks' },
+      { src: 'assets/minecraft/astra/[NEW] Greenwood - side platforms with express tracks2.jpg', caption: 'Spacious underground concourse with coffered ceiling, central clock, fare gates, and green accent pillars' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Deltara Station — 2nd-Gen Elevated Side Platforms',
+    summary: 'Second-generation elevated side-platform station with a curved glazed roof, yellow trim bands, orange "DELTARA" roundel, and views toward the steel truss bridge.',
+    images: [
+      { src: 'assets/minecraft/astra/[2nd-gen] Deltara - elevated side platforms1.jpg', caption: 'Sunset exterior showing the glazed curved roof, yellow trim bands, and truss bridge in the background' },
+      { src: 'assets/minecraft/astra/[2nd-gen] Deltara - elevated side platforms2.jpg', caption: 'Front entrance with orange "DELTARA" roundel, yellow overhang, and dual escalators' },
+      { src: 'assets/minecraft/astra/[2nd-gen] Deltara - elevated side platforms3.jpg', caption: 'Concourse interior with fare gates and custom wall art' },
+      { src: 'assets/minecraft/astra/[2nd-gen] Deltara - elevated side platforms4.jpg', caption: 'Sunset platform view showing yellow trim, overhead PIDs, glazed roof, and truss bridge outside' }
+    ]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Timberbound Dunes Station — Extra Long Platforms (120m)',
+    summary: 'Massive 120m elevated station rising above a desert village and river valley, designed to accommodate extra-long train consists.',
+    images: [{ src: 'assets/minecraft/astra/[NEW] timberbound dunes - extra long platforms 120m.jpg', caption: 'Sunset exterior view of the 120m elevated station above the desert village and river valley' }]
+  },
+  {
+    category: 'elevated-stations',
+    categoryLabel: 'Elevated Stations',
+    title: 'Cliffspire Station — PSD and PIDS Trial',
+    summary: 'Open-ended elevated station testing half-height platform screen doors and overhead PIDs beneath a glazed grid canopy with yellow accent pillars at sunset.',
+    images: [{ src: 'assets/minecraft/astra/Cliffspire - PSD and PIDS trial.jpg', caption: 'Track-level sunset view showing half-height PSDs, overhead PIDs, and the glazed grid canopy' }]
+  },
+  {
+    category: 'bridges-depots',
+    categoryLabel: 'Bridges & Depots',
+    title: 'Seabridge Crossing',
+    summary: 'Multi-span concrete arch bridge crossing open water at sunset with an approaching yellow/orange-striped metro train.',
+    images: [{ src: 'assets/minecraft/astra/Seabridge Crossing.jpg', caption: 'Multi-span arched bridge across the water at sunset with a yellow/orange-striped train crossing' }]
+  },
+  {
+    category: 'bridges-depots',
+    categoryLabel: 'Bridges & Depots',
+    title: 'Lake Hearthsand',
+    summary: 'Long steel truss bridge spanning Lake Hearthsand at dusk, connecting directly into a lakeside elevated station.',
+    images: [{ src: 'assets/minecraft/astra/Lake Hearthsand.jpg', caption: 'Steel truss bridge spanning the lake at dusk with a yellow-fronted train approaching the station' }]
+  },
+  {
+    category: 'bridges-depots',
+    categoryLabel: 'Bridges & Depots',
+    title: 'Train Depot (Elevated)',
+    summary: 'Elevated train stabling depot framed by terracotta columns and a steel-mesh canopy, housing maintenance and out-of-service rolling stock.',
+    images: [
+      { src: 'assets/minecraft/astra/[NEW] Train Depot (elevated) 1.jpg', caption: 'Sunset exterior view of the elevated stabling depot with terracotta pillars and steel-mesh roof' },
+      { src: 'assets/minecraft/astra/[NEW] Train Depot (elevated) 2.jpg', caption: 'Interior stabling bay with a yellow "Out Of Service" train alongside a Solara City train' }
+    ]
+  },
+  {
+    category: 'bridges-depots',
+    categoryLabel: 'Bridges & Depots',
+    title: 'Train Depot (Underground)',
+    summary: 'Multi-track underground train depot with green tunnel approach signals, red-carpeted inspection walkways, granite columns, and a steel-mesh maintenance ceiling.',
+    images: [
+      { src: 'assets/minecraft/astra/[NEW] Train Depot (underground)1.jpg', caption: 'Wide tunnel approach looking into the lit underground stabling bays with green signals' },
+      { src: 'assets/minecraft/astra/[NEW] Train Depot (underground)2.jpg', caption: 'Close-up of JR-style trains parked between red-carpeted inspection walkways and granite columns' },
+      { src: 'assets/minecraft/astra/[NEW] Train Depot (underground)3.jpg', caption: 'Side view between two blue-striped trains beneath the steel-mesh ceiling and maintenance structure' }
+    ]
+  }
+];
+
 function createSpecificationsRows(rows) {
   return rows.map(([label, value]) => {
     const row = document.createElement('div');
@@ -1307,7 +1589,7 @@ function openMinecraftBuildLightbox(lightbox, build, image, trigger) {
   lightbox.showModal();
 }
 
-function openTorisukaPoiLightbox(lightbox, poi, image, trigger) {
+function openMinecraftPoiLightbox(lightbox, poi, image, trigger) {
   const category = lightbox.querySelector('.minecraft-build-lightbox-category');
   const title = lightbox.querySelector('#minecraft-build-lightbox-title');
   const structureId = lightbox.querySelector('.minecraft-build-lightbox-id');
@@ -1327,7 +1609,7 @@ function openTorisukaPoiLightbox(lightbox, poi, image, trigger) {
   lightbox.showModal();
 }
 
-function createTorisukaPoiCard(poi, lightbox) {
+function createMinecraftPoiCard(poi, lightbox, categoryDataset) {
   const card = document.createElement('article');
   const media = document.createElement('div');
   const trigger = document.createElement('button');
@@ -1341,7 +1623,7 @@ function createTorisukaPoiCard(poi, lightbox) {
   let slideDots = [];
 
   card.className = 'torisuka-poi-card';
-  card.dataset.torisukaPoiCategory = poi.category;
+  card.dataset[categoryDataset] = poi.category;
   media.className = 'torisuka-poi-media';
   trigger.className = 'torisuka-poi-image-trigger';
   trigger.type = 'button';
@@ -1369,7 +1651,7 @@ function createTorisukaPoiCard(poi, lightbox) {
     });
   }
 
-  trigger.addEventListener('click', () => openTorisukaPoiLightbox(lightbox, poi, poi.images[activeSlide], trigger));
+  trigger.addEventListener('click', () => openMinecraftPoiLightbox(lightbox, poi, poi.images[activeSlide], trigger));
   if (poi.images.length > 1) {
     const controls = document.createElement('div');
     const previous = document.createElement('button');
@@ -1429,7 +1711,7 @@ if (minecraftBuildGrid && minecraftBuildLightbox) {
   const torisukaPoiSection = document.querySelector('.torisuka-poi-section');
   const torisukaPoiGrid = torisukaPoiSection?.querySelector('#torisuka-poi-grid');
   if (torisukaPoiSection && torisukaPoiGrid) {
-    torisukaPoiGrid.replaceChildren(...torisukaWorldPois.map(poi => createTorisukaPoiCard(poi, minecraftBuildLightbox)));
+    torisukaPoiGrid.replaceChildren(...torisukaWorldPois.map(poi => createMinecraftPoiCard(poi, minecraftBuildLightbox, 'torisukaPoiCategory')));
     const poiFilters = Array.from(torisukaPoiSection.querySelectorAll('[data-torisuka-poi-filter]'));
     const poiCards = Array.from(torisukaPoiGrid.querySelectorAll('.torisuka-poi-card'));
     poiFilters.forEach(filter => {
@@ -1440,6 +1722,44 @@ if (minecraftBuildGrid && minecraftBuildLightbox) {
         });
         poiCards.forEach(card => {
           card.hidden = selectedCategory !== 'all' && card.dataset.torisukaPoiCategory !== selectedCategory;
+        });
+      });
+    });
+  }
+
+  const arabianBuildSection = document.querySelector('.arabian-build-section');
+  const arabianBuildGrid = arabianBuildSection?.querySelector('#arabian-build-grid');
+  if (arabianBuildSection && arabianBuildGrid) {
+    arabianBuildGrid.replaceChildren(...mtrArabianNotableBuilds.map(build => createMinecraftPoiCard(build, minecraftBuildLightbox, 'arabianBuildCategory')));
+    const arabianFilters = Array.from(arabianBuildSection.querySelectorAll('[data-arabian-build-filter]'));
+    const arabianCards = Array.from(arabianBuildGrid.querySelectorAll('.torisuka-poi-card'));
+    arabianFilters.forEach(filter => {
+      filter.addEventListener('click', () => {
+        const selectedCategory = filter.dataset.arabianBuildFilter;
+        arabianFilters.forEach(button => {
+          button.setAttribute('aria-pressed', String(button === filter));
+        });
+        arabianCards.forEach(card => {
+          card.hidden = selectedCategory !== 'all' && card.dataset.arabianBuildCategory !== selectedCategory;
+        });
+      });
+    });
+  }
+
+  const astraBuildSection = document.querySelector('.astra-build-section');
+  const astraBuildGrid = astraBuildSection?.querySelector('#astra-build-grid');
+  if (astraBuildSection && astraBuildGrid) {
+    astraBuildGrid.replaceChildren(...mtrAstraNotableBuilds.map(build => createMinecraftPoiCard(build, minecraftBuildLightbox, 'astraBuildCategory')));
+    const astraFilters = Array.from(astraBuildSection.querySelectorAll('[data-astra-build-filter]'));
+    const astraCards = Array.from(astraBuildGrid.querySelectorAll('.torisuka-poi-card'));
+    astraFilters.forEach(filter => {
+      filter.addEventListener('click', () => {
+        const selectedCategory = filter.dataset.astraBuildFilter;
+        astraFilters.forEach(button => {
+          button.setAttribute('aria-pressed', String(button === filter));
+        });
+        astraCards.forEach(card => {
+          card.hidden = selectedCategory !== 'all' && card.dataset.astraBuildCategory !== selectedCategory;
         });
       });
     });
@@ -1633,7 +1953,11 @@ if (specificationsDialog) {
           ['Model / 車型', `${taiwanStock.name} / ${taiwanStock.zh}`],
           ['System & line(s) / 系統與路線', `${taiwanStock.system.name} / ${taiwanStock.system.nameZh} · ${lineNames}`],
           ['Manufacturer / 製造商', taiwanStock.manufacturer],
+          ...(taiwanStock.built ? [['Build years / 製造年份', taiwanStock.built]] : []),
           ['Service entry / 投入服務', taiwanStock.year],
+          ...(taiwanStock.fleet ? [['Fleet / 車隊數量', taiwanStock.fleet]] : []),
+          ...(taiwanStock.numbering ? [['Fleet numbers / 車輛編號', taiwanStock.numbering]] : []),
+          ...(taiwanStock.depot ? [['Depot(s) / 機廠', taiwanStock.depot]] : []),
           ['Car count / 編組車數', `${taiwanStock.cars} cars`],
           ['Exact formation / 列車編組', taiwanStock.formation],
           ['Max speed / 最高速度', taiwanStock.maxSpeed],
@@ -1649,13 +1973,25 @@ if (specificationsDialog) {
         const sourceLabel = document.createElement('dt');
         const sourceDescription = document.createElement('dd');
         sourceLabel.textContent = 'Sources / 來源';
-        sourceDescription.append(
-          createTaiwanLink(getTaiwanModelUrl(taiwanStock), 'Model article · Wikipedia'),
-          document.createTextNode(' · '),
-          createTaiwanLink(taiwanStock.system.en, 'System · English'),
-          document.createTextNode(' · '),
-          createTaiwanLink(taiwanStock.system.zh, '系統 · 繁體中文')
-        );
+        if (taiwanStock.articleZhUrl) {
+          sourceDescription.append(
+            createTaiwanLink(getTaiwanModelUrl(taiwanStock), 'English Wikipedia'),
+            document.createTextNode(' · '),
+            createTaiwanLink(getTaiwanModelZhUrl(taiwanStock), '繁體中文維基百科'),
+            document.createTextNode(' · '),
+            createTaiwanLink(taiwanStock.system.en, 'System · English'),
+            document.createTextNode(' · '),
+            createTaiwanLink(taiwanStock.system.zh, '系統 · 繁體中文')
+          );
+        } else {
+          sourceDescription.append(
+            createTaiwanLink(getTaiwanModelUrl(taiwanStock), 'Model article · Wikipedia'),
+            document.createTextNode(' · '),
+            createTaiwanLink(taiwanStock.system.en, 'System · English'),
+            document.createTextNode(' · '),
+            createTaiwanLink(taiwanStock.system.zh, '系統 · 繁體中文')
+          );
+        }
         sourceRow.append(sourceLabel, sourceDescription);
         specificationsList.append(sourceRow);
         specificationsEyebrow.textContent = 'TAIWAN EDITION / ROLLING STOCK';

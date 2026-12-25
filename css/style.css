@@ -317,13 +317,15 @@ footer p { color: var(--muted); }
 .taiwan-system-heading h3 { min-width: 0; flex: 1 1 360px; overflow-wrap: anywhere; }
 .taiwan-system-heading p { width: 100%; margin: 0; text-align: left; }
 .taiwan-system-sources { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; margin-top: 4px; }
-.taiwan-system-sources a, .taiwan-stock-source { color: var(--subtle); font-size: 10px; text-decoration: underline; text-underline-offset: 3px; }
+.taiwan-system-sources a, .taiwan-line-sources a, .taiwan-stock-sources a { color: var(--subtle); font-size: 10px; text-decoration: underline; text-underline-offset: 3px; }
 .taiwan-lines { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 10px; margin: 0 0 20px; }
 .taiwan-line-card { min-width: 0; padding: 14px; border: 1px solid var(--line); background: var(--bg-card); }
 .taiwan-line-title { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
 .taiwan-line-title h4 { min-width: 0; margin: 0; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
-.taiwan-line-zh, .taiwan-line-termini, .taiwan-line-summary { margin-top: 5px; color: var(--muted); font-size: 10px; line-height: 1.65; }
+.taiwan-line-zh, .taiwan-line-color, .taiwan-line-termini, .taiwan-line-service, .taiwan-line-summary, .taiwan-line-status { margin-top: 5px; color: var(--muted); font-size: 10px; line-height: 1.65; }
 .taiwan-line-termini strong, .taiwan-line-summary strong { color: var(--subtle); font-weight: 650; }
+.taiwan-line-sources, .taiwan-stock-sources { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 9px; }
+.taiwan-line-status { color: var(--green); font-weight: 700; }
 .taiwan-stock-photo { position: relative; min-height: 170px; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 60% 100%, var(--green-soft), transparent 65%), var(--bg); }
 .taiwan-stock-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .taiwan-stock-photo img[hidden] { display: none; }
@@ -340,7 +342,7 @@ footer p { color: var(--muted); }
 .taiwan-stock-source { display: inline-block; margin-top: 7px; }
 .taiwan-modal-photo { position: relative; width: min(100%, 500px); min-height: 160px; margin: 0 auto 12px; }
 .taiwan-modal-photo img { display: block; width: 100%; max-height: 270px; aspect-ratio: 16 / 9; object-fit: cover; background: var(--bg); }
-.taiwan-modal-photo figcaption { margin-top: 5px; color: var(--subtle); font-size: 9px; text-align: right; }
+.taiwan-modal-photo figcaption { margin-top: 5px; color: var(--subtle); font-size: 9px; line-height: 1.6; text-align: right; }
 .taiwan-modal-photo figcaption a { color: var(--subtle); text-decoration: underline; text-underline-offset: 3px; }
 .taiwan-photo-fallback[hidden] { display: none; }
 .edition-group { padding-top: clamp(48px, 6vw, 76px); }
@@ -400,7 +402,7 @@ footer p { color: var(--muted); }
 [data-edition-group="minecraft"] .minecraft-build-id { max-width: 100%; padding: 4px 6px; border: 1px solid var(--line); border-radius: 2px; background: var(--bg-raised); color: var(--subtle); font-family: Consolas, "Courier New", monospace; font-size: 8px; line-height: 1.5; overflow-wrap: anywhere; }
 [data-edition-group="minecraft"] .minecraft-build-copy h4 { margin-top: 12px; color: var(--text); font-size: 16px; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }
 [data-edition-group="minecraft"] .minecraft-build-copy p { margin-top: 8px; color: var(--muted); font-size: 11px; line-height: 1.65; }
-[data-edition-group="minecraft"] .torisuka-poi-section { margin-top: clamp(42px, 6vw, 72px); }
+[data-edition-group="minecraft"] .torisuka-poi-section, [data-edition-group="minecraft"] .arabian-build-section, [data-edition-group="minecraft"] .astra-build-section { margin-top: clamp(42px, 6vw, 72px); }
 [data-edition-group="minecraft"] .torisuka-poi-heading { max-width: 760px; margin-bottom: 18px; }
 [data-edition-group="minecraft"] .torisuka-poi-heading h3 { color: var(--text); font-size: clamp(22px, 3vw, 30px); font-weight: 650; letter-spacing: -.04em; line-height: 1.2; }
 [data-edition-group="minecraft"] .torisuka-poi-heading p { margin-top: 8px; color: var(--muted); font-size: 12px; line-height: 1.7; }
